@@ -87,12 +87,22 @@ input[type=text], input[type=email], input[type=tel] { font: 500 16px var(--font
 .semana h3 { font-size: 20px; margin-top: 14px; color: var(--laranja); }
 .semana p { margin-top: 8px; color: var(--creme-2); font-size: 15px; }
 
+.professor { padding-block: 72px; }
+.professor .wrap { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 48px; align-items: center; }
+.professor img { width: 100%; height: auto; display: block; border-radius: 24px; box-shadow: 0 0 0 2px rgba(255,122,0,.5), 0 0 60px rgba(255,122,0,.3); }
+.professor h2 { font-size: clamp(28px, 4vw, 44px); font-weight: 800; margin-top: 10px; color: var(--creme); }
+.professor h2 em { font-style: normal; color: var(--laranja); }
+.professor p.txt { margin-top: 18px; font-size: 17px; color: var(--creme-2); }
+.professor p.txt + p.txt { margin-top: 12px; }
+.professor .frase { margin-top: 24px; border-left: 3px solid var(--laranja); padding-left: 16px; font-size: 20px; font-weight: 700; color: var(--creme); }
 footer { padding-block: 32px; color: #A8968A; font-size: 13px; border-top: 1px solid rgba(255,122,0,.2); }
 footer p + p { margin-top: 8px; }
 
 @media (max-width: 860px) {
   .hero .wrap { grid-template-columns: minmax(0, 1fr); }
   .semanas { grid-template-columns: 1fr; }
+  .professor .wrap { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .professor img { max-width: 420px; margin-inline: auto; }
   .card { padding: 24px 20px; }
 }
 </style>
@@ -155,6 +165,19 @@ footer p + p { margin-top: 8px; }
   </div>
 </section>
 
+<section class="professor">
+  <div class="wrap">
+    <img src="professor-francelino-desafio.jpg" alt="Professor Rodrigo Francelino" width="680" height="853" loading="lazy">
+    <div>
+      <p class="eyebrow">Quem conduz o desafio</p>
+      <h2>Prof. <em>Rodrigo Francelino</em></h2>
+      <p class="txt">Criador do Programa de Metas, o método que transforma o edital em metas prontas para executar, guiado por questões comentadas.</p>
+      <p class="txt">No Desafio 21 Dias, ele acompanha você de perto para criar o hábito de estudo que leva à aprovação.</p>
+      <p class="frase">"Edital de concurso não respeita fim de semana."</p>
+    </div>
+  </div>
+</section>
+
 <section class="secao">
   <div class="wrap">
     <p class="eyebrow">Como funciona</p>
@@ -176,7 +199,7 @@ footer p + p { margin-top: 8px; }
 
 <script>
 const ENDPOINT = "https://script.google.com/macros/s/AKfycbyKwInHuHjVgyLiNNXdWt0JHvTwyjedyXyjyUOLcj2nTXrRFjAqoJGHogD3mNXhU6c9Tw/exec";
-const FORMS_URL = ""; // link do Google Forms (com nome e e-mail pré-preenchidos)
+const FORMS_URL = ""; // link pré-preenchido do Google Forms (NOME, EMAIL e WHATS são trocados pelos dados da pessoa)
 (function () {
   const form = document.getElementById("form-lead"), erro = document.getElementById("erro"), btn = document.getElementById("enviar");
   const tel = document.getElementById("whatsapp");
@@ -195,7 +218,7 @@ const FORMS_URL = ""; // link do Google Forms (com nome e e-mail pré-preenchido
     btn.disabled = true; btn.textContent = "Garantindo sua vaga...";
     try { await fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: new URLSearchParams({ nome, whatsapp: dig, email, origem: "desafio-21-dias", pagina: location.href }) }); } catch (e) {}
     document.getElementById("sucesso-titulo").textContent = nome.split(" ")[0] + ", falta só um passo!";
-    if (FORMS_URL) document.getElementById("link-forms").href = FORMS_URL.replace("NOME", encodeURIComponent(nome)).replace("EMAIL", encodeURIComponent(email));
+    if (FORMS_URL) document.getElementById("link-forms").href = FORMS_URL.replace("NOME", encodeURIComponent(nome)).replace("EMAIL", encodeURIComponent(email)).replace("WHATS", encodeURIComponent(tel.value));
     else { document.getElementById("link-forms").hidden = true; document.getElementById("sem-forms").hidden = false; }
     document.getElementById("form-area").hidden = true; document.getElementById("sucesso").hidden = false;
   });
