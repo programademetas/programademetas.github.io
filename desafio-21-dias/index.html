@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Desafio 21 Dias | Programa de Metas</title>
+<meta name="description" content="Participe grátis do Desafio 21 Dias do Programa de Metas do Prof. Rodrigo Francelino.">
+<meta property="og:title" content="Desafio 21 Dias do Programa de Metas">
+<meta property="og:description" content="Participe grátis: 21 dias de metas diárias e questões comentadas com o Prof. Rodrigo Francelino.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+<style>
+:root {
+  --preto: #0B0705; --preto-2: #1A0F08; --laranja: #FF7A00; --laranja-2: #FF9A2E; --brilho: #FFC266;
+  --creme: #FBE9D7; --creme-2: #D9C3AE; --branco: #FFFFFF; --tinta: #1A0F08; --cinza: #6B5A4C; --linha: #EADBCB; --verde: #1FA855;
+  --font: "Poppins", "Segoe UI", system-ui, -apple-system, sans-serif; --max: 1080px;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; font-family: var(--font); color: var(--creme); background: var(--preto); font-size: 16px; line-height: 1.6; }
+h1, h2, h3 { line-height: 1.1; margin: 0; letter-spacing: -0.02em; text-wrap: balance; }
+p { margin: 0; }
+.wrap { max-width: var(--max); margin: 0 auto; padding-inline: 20px; }
+.eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--laranja-2); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 14px 28px; border-radius: 999px; border: 0; font: 700 16px/1.2 var(--font); text-decoration: none; cursor: pointer; width: 100%; transition: transform .15s ease, box-shadow .15s ease; }
+.btn-laranja { background: var(--laranja); color: var(--preto); box-shadow: 0 0 24px rgba(255,122,0,.45); }
+.btn-laranja:hover { background: var(--laranja-2); transform: translateY(-1px); }
+.btn-verde { background: var(--verde); color: var(--branco); }
+.btn-verde:hover { background: #178C46; }
+.btn:focus-visible, input:focus-visible { outline: 3px solid var(--brilho); outline-offset: 3px; }
+
+.topo .wrap { display: flex; align-items: center; gap: 12px; padding-block: 18px; font-weight: 700; font-size: 15px; }
+.selo { width: 36px; height: 36px; border-radius: 10px; border: 2px solid var(--laranja); color: var(--laranja); display: grid; place-items: center; font-weight: 800; box-shadow: 0 0 14px rgba(255,122,0,.5); }
+.topo small { display: block; font-weight: 500; font-size: 12px; color: var(--creme-2); }
+
+.hero { position: relative; overflow: hidden; padding-block: 24px 80px;
+  background:
+    radial-gradient(circle at 78% 30%, rgba(255,122,0,.35), transparent 40%),
+    radial-gradient(circle at 10% 90%, rgba(255,122,0,.18), transparent 35%),
+    var(--preto); }
+.hero::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .55;
+  background-image:
+    radial-gradient(circle, rgba(255,170,60,.9) 1px, transparent 1.6px),
+    radial-gradient(circle, rgba(255,120,0,.7) 1.4px, transparent 2px);
+  background-size: 46px 46px, 83px 83px; background-position: 0 0, 20px 30px;
+  mask-image: radial-gradient(circle at 75% 35%, #000 0%, transparent 60%); -webkit-mask-image: radial-gradient(circle at 75% 35%, #000 0%, transparent 60%); }
+.hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 48px; align-items: start; }
+.tag { display: inline-block; border: 2px solid var(--laranja); color: var(--brilho); border-radius: 8px; padding: 4px 14px; font-weight: 800; font-size: 15px; letter-spacing: .06em; box-shadow: 0 0 16px rgba(255,122,0,.45); }
+.hero h1 { font-size: clamp(40px, 6vw, 66px); font-weight: 800; margin-top: 20px; color: var(--creme); }
+.hero h1 em { font-style: normal; color: var(--laranja); text-shadow: 0 0 28px rgba(255,122,0,.45); display: block; }
+.linha-laranja { height: 2px; width: 72%; margin-top: 22px; background: linear-gradient(90deg, var(--laranja), transparent); }
+.hero .sub { margin-top: 20px; font-size: 18px; color: var(--creme-2); max-width: 30em; }
+.lista { list-style: none; padding: 0; margin: 26px 0 0; display: grid; gap: 12px; }
+.lista li { display: flex; gap: 12px; align-items: flex-start; font-size: 16px; color: var(--creme); }
+.lista li::before { content: "›"; flex: none; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--laranja); color: var(--laranja); font-weight: 800; display: grid; place-items: center; font-size: 18px; line-height: 1; }
+.info { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.info span { border: 1px solid rgba(255,122,0,.5); background: rgba(255,122,0,.08); border-radius: 999px; padding: 8px 16px; font-size: 14px; font-weight: 600; color: var(--brilho); }
+.assinatura { margin-top: 26px; font-size: 13px; font-weight: 800; letter-spacing: .14em; color: var(--laranja); }
+
+.card { background: var(--branco); color: var(--tinta); border-radius: 24px; padding: 30px; box-shadow: 0 0 0 2px rgba(255,122,0,.6), 0 0 60px rgba(255,122,0,.35); }
+.card h2 { font-size: 24px; font-weight: 800; }
+.card .passo { font-size: 13px; font-weight: 800; color: var(--laranja); letter-spacing: .1em; text-transform: uppercase; }
+.card p.desc { margin-top: 8px; color: var(--cinza); font-size: 15px; }
+form { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 22px; }
+label, input { min-width: 0; }
+input[type=text], input[type=email], input[type=tel] { width: 100%; }
+label { font-size: 14px; font-weight: 600; display: grid; gap: 6px; }
+input[type=text], input[type=email], input[type=tel] { font: 500 16px var(--font); padding: 14px 16px; border-radius: 14px; border: 1.5px solid var(--linha); background: #FFF9F3; color: var(--tinta); }
+.check { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; font-weight: 500; color: var(--cinza); }
+.check input { flex: none; margin-top: 3px; width: 18px; height: 18px; accent-color: var(--laranja); }
+.erro { background: #FDECEC; color: #B42318; border-radius: 12px; padding: 10px 14px; font-size: 14px; font-weight: 600; }
+.nota { font-size: 12.5px; color: var(--cinza); text-align: center; }
+.etapas { display: grid; gap: 14px; margin-top: 22px; }
+.etapa { border: 1.5px solid var(--linha); border-radius: 18px; padding: 18px; display: grid; gap: 12px; }
+.etapa h3 { font-size: 17px; display: flex; gap: 10px; align-items: center; }
+.etapa h3 span { width: 28px; height: 28px; border-radius: 50%; background: var(--laranja); color: var(--preto); display: grid; place-items: center; font-size: 14px; flex: none; }
+.etapa p { font-size: 14px; color: var(--cinza); }
+.etapa.feita { background: #FFF6EC; border-color: #FFD3A6; }
+.etapa.feita h3 span { background: var(--verde); color: var(--branco); }
+
+.secao { padding-block: 72px; background: var(--preto-2); border-top: 1px solid rgba(255,122,0,.25); }
+.secao h2 { font-size: clamp(26px, 3.6vw, 38px); font-weight: 800; margin-top: 10px; color: var(--creme); }
+.semanas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 36px; }
+.semana { border: 1px solid rgba(255,122,0,.35); background: rgba(255,122,0,.05); border-radius: 22px; padding: 26px; }
+.semana b { display: inline-block; border: 2px solid var(--laranja); color: var(--brilho); border-radius: 8px; padding: 2px 12px; font-size: 13px; letter-spacing: .06em; }
+.semana h3 { font-size: 20px; margin-top: 14px; color: var(--laranja); }
+.semana p { margin-top: 8px; color: var(--creme-2); font-size: 15px; }
+
+footer { padding-block: 32px; color: #A8968A; font-size: 13px; border-top: 1px solid rgba(255,122,0,.2); }
+footer p + p { margin-top: 8px; }
+
+@media (max-width: 860px) {
+  .hero .wrap { grid-template-columns: minmax(0, 1fr); }
+  .semanas { grid-template-columns: 1fr; }
+  .card { padding: 24px 20px; }
+}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap"><span class="selo">PM</span><span>Programa de Metas<small>Prof. Rodrigo Francelino</small></span></div>
+</header>
+
+<section class="hero" id="cadastro">
+  <div class="wrap">
+    <div>
+      <span class="tag">GRATUITO · VAGAS LIMITADAS</span>
+      <h1><em>Desafio 21 Dias</em>do Programa de Metas</h1>
+      <div class="linha-laranja"></div>
+      <p class="sub">Três semanas de estudo guiado, com metas diárias e questões comentadas, para você criar o hábito e começar 2027 na frente.</p>
+      <ul class="lista">
+        <li>Uma meta por dia, pronta para executar, sem perder tempo decidindo o que estudar</li>
+        <li>Questões comentadas no estilo das principais bancas</li>
+        <li>Acompanhamento do Prof. Rodrigo Francelino durante os 21 dias</li>
+        <li>Conteúdo montado a partir do que os participantes mais pedirem</li>
+      </ul>
+      <div class="info">
+        <span>Início em breve</span>
+        <span>21 dias</span>
+        <span>100% online</span>
+      </div>
+      <p class="assinatura">#PROFESSOR FRANCELINO</p>
+    </div>
+
+    <div class="card">
+      <div id="form-area">
+        <p class="passo">Passo 1 de 2</p>
+        <h2>Garanta sua vaga no desafio</h2>
+        <p class="desc">Preencha seus dados para entrar na plataforma do desafio.</p>
+        <form id="form-lead" novalidate>
+          <label>Nome<input type="text" id="nome" autocomplete="name" placeholder="Como você quer ser chamado" required></label>
+          <label>E-mail<input type="email" id="email" autocomplete="email" placeholder="voce@email.com" required></label>
+          <label>WhatsApp<input type="tel" id="whatsapp" autocomplete="tel" inputmode="tel" placeholder="(61) 90000-0000" required></label>
+          <label class="check"><input type="checkbox" id="consentimento" required>Autorizo o envio de informações sobre o Desafio 21 Dias e outros materiais do Prof. Rodrigo Francelino.</label>
+          <p class="erro" id="erro" hidden></p>
+          <button class="btn btn-laranja" id="enviar" type="submit">Quero participar</button>
+          <p class="nota">Seus dados não são compartilhados com terceiros.</p>
+        </form>
+      </div>
+      <div id="sucesso" hidden>
+        <p class="passo">Vaga garantida</p>
+        <h2 id="sucesso-titulo">Falta só um passo!</h2>
+        <div class="etapas">
+          <div class="etapa">
+            <h3><span>2</span>Responda as perguntas e entre no grupo</h3>
+            <p>Responda 3 perguntas rápidas para o desafio ser montado com o conteúdo que você mais precisa. <strong>Ao enviar as respostas, aparece o link do grupo do WhatsApp do desafio.</strong></p>
+            <p id="sem-forms" hidden><strong>Nossa equipe vai te mandar pelo WhatsApp o link das perguntas e do grupo do desafio. Fique de olho!</strong></p>
+            <a class="btn btn-laranja" id="link-forms" href="#" target="_blank" rel="noopener">Responder e liberar o grupo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="wrap">
+    <p class="eyebrow">Como funciona</p>
+    <h2>21 dias, três semanas, um hábito novo</h2>
+    <div class="semanas">
+      <div class="semana"><b>SEMANA 1</b><h3>Entrar no ritmo</h3><p>Metas curtas para criar constância e conhecer o método.</p></div>
+      <div class="semana"><b>SEMANA 2</b><h3>Ganhar volume</h3><p>Mais questões por dia, com revisão do que foi errado.</p></div>
+      <div class="semana"><b>SEMANA 3</b><h3>Fechar forte</h3><p>Revisão final e um simulado para medir sua evolução.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Os dados informados (nome, e-mail e WhatsApp) são usados para o Desafio 21 Dias e comunicações do Programa de Metas, conforme a Lei nº 13.709/2018 (LGPD). Você pode pedir a exclusão a qualquer momento.</p>
+    <p>© 2026 Prof. Rodrigo Francelino · programademetas.com.br</p>
+  </div>
+</footer>
+
+<script>
+const ENDPOINT = "https://script.google.com/macros/s/AKfycbyKwInHuHjVgyLiNNXdWt0JHvTwyjedyXyjyUOLcj2nTXrRFjAqoJGHogD3mNXhU6c9Tw/exec";
+const FORMS_URL = ""; // link do Google Forms (com nome e e-mail pré-preenchidos)
+(function () {
+  const form = document.getElementById("form-lead"), erro = document.getElementById("erro"), btn = document.getElementById("enviar");
+  const tel = document.getElementById("whatsapp");
+  tel.addEventListener("input", function () {
+    let d = tel.value.replace(/\D/g, "").slice(0, 11);
+    tel.value = d.length > 6 ? "(" + d.slice(0, 2) + ") " + d.slice(2, d.length - 4) + "-" + d.slice(-4) : d.length > 2 ? "(" + d.slice(0, 2) + ") " + d.slice(2) : d;
+  });
+  function falha(msg, campo) { erro.textContent = msg; erro.hidden = false; if (campo) campo.focus(); }
+  form.addEventListener("submit", async function (ev) {
+    ev.preventDefault(); erro.hidden = true;
+    const nome = document.getElementById("nome").value.trim(), email = document.getElementById("email").value.trim(), dig = tel.value.replace(/\D/g, "");
+    if (nome.length < 2) return falha("Digite seu nome.", document.getElementById("nome"));
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return falha("Digite um e-mail válido.", document.getElementById("email"));
+    if (dig.length < 10) return falha("Digite seu WhatsApp com DDD.", tel);
+    if (!document.getElementById("consentimento").checked) return falha("Marque a caixa de autorização.", document.getElementById("consentimento"));
+    btn.disabled = true; btn.textContent = "Garantindo sua vaga...";
+    try { await fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: new URLSearchParams({ nome, whatsapp: dig, email, origem: "desafio-21-dias", pagina: location.href }) }); } catch (e) {}
+    document.getElementById("sucesso-titulo").textContent = nome.split(" ")[0] + ", falta só um passo!";
+    if (FORMS_URL) document.getElementById("link-forms").href = FORMS_URL.replace("NOME", encodeURIComponent(nome)).replace("EMAIL", encodeURIComponent(email));
+    else { document.getElementById("link-forms").hidden = true; document.getElementById("sem-forms").hidden = false; }
+    document.getElementById("form-area").hidden = true; document.getElementById("sucesso").hidden = false;
+  });
+})();
+</script>
+</body>
+</html>
