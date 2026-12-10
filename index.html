@@ -105,6 +105,23 @@ a { color: inherit; }
 .prog-ms .btn-cta { background: var(--menta); color: var(--petroleo); }
 .prog-ms .btn-cta:hover { background: #6BE2B3; }
 
+/* em breve: paletas inspiradas nas marcas */
+.breve-titulo { margin-top: 48px; font-size: 20px; font-weight: 800; }
+.programas-breve { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 18px; }
+.prog-breve { padding: 26px; gap: 12px; border-radius: 22px; }
+.prog-breve h3 { font-size: 23px; }
+.prog-breve p { font-size: 14.5px; }
+@media (max-width: 860px) { .programas-breve { grid-template-columns: 1fr; } }
+.prog-metro { background: #00573A; }
+.prog-metro::after { background: radial-gradient(circle, #00A651, transparent 70%); }
+.prog-metro .status { background: #F7941D; color: #2B1A00; }
+.prog-bb { background: #2E3FBF; }
+.prog-bb::after { background: radial-gradient(circle, #465EFF, transparent 70%); }
+.prog-bb .status { background: #FCFC30; color: #1A237E; }
+.prog-ses { background: #1F3A70; }
+.prog-ses::after { background: radial-gradient(circle, #32569A, transparent 70%); }
+.prog-ses .status { background: #70A342; color: #FFFFFF; }
+
 .anteriores { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .anteriores > span { font-size: 14px; font-weight: 600; color: var(--cinza); margin-right: 4px; }
 .chip { display: inline-flex; align-items: center; gap: 8px; background: var(--branco); border: 1.5px solid var(--linha); border-radius: 999px; padding: 8px 16px; font-size: 14px; font-weight: 600; }
@@ -213,6 +230,27 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
           <a class="btn btn-cta" href="https://chk.eduzz.com/7WXGJ6A20A?a=38704104" target="_blank" rel="noopener">Garantir minha vaga</a>
           <a class="btn btn-contorno" href="/ministerio-da-saude/">Baixar edital verticalizado</a>
         </div>
+      </article>
+    </div>
+
+    <h3 class="breve-titulo">Em breve</h3>
+    <div class="programas-breve">
+      <article class="prog prog-breve prog-metro">
+        <span class="status">Em breve</span>
+        <h3>Metrô-DF<span>Companhia do Metropolitano do Distrito Federal</span></h3>
+        <p>Programa de Metas para o concurso do Metrô-DF, com questões comentadas e cronograma até a prova.</p>
+      </article>
+
+      <article class="prog prog-breve prog-bb">
+        <span class="status">Em breve</span>
+        <h3>Banco do Brasil<span>Banco do Brasil S.A.</span></h3>
+        <p>Programa de Metas para o concurso do Banco do Brasil, com questões comentadas e cronograma até a prova.</p>
+      </article>
+
+      <article class="prog prog-breve prog-ses">
+        <span class="status">Em breve</span>
+        <h3>SES-DF<span>Secretaria de Estado de Saúde do DF</span></h3>
+        <p>Programa de Metas para o concurso da Secretaria de Saúde, com questões comentadas e cronograma até a prova.</p>
       </article>
     </div>
 
