@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maratona SES-DF | Programa de Metas</title>
+<meta name="description" content="Maratona SES-DF com o Prof. Rodrigo Francelino: sábado, 19/12, das 10h às 16h, 6 aulas ao vivo no YouTube com os conhecimentos gerais do edital. Gratuito.">
+<meta property="og:title" content="Maratona SES-DF: 6 aulas ao vivo no sábado, 19/12">
+<meta property="og:description" content="Das 10h às 16h, ao vivo no YouTube: LODF, LC 840, Realidade do DF e RIDE, II PDPM, Maria da Penha e SUS. Gratuito.">
+<meta property="og:image" content="https://programademetas.com.br/ses-df/capa-analise.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+<style>
+:root {
+  --roxo: #24477A;
+  --roxo-2: #3A69A6;
+  --roxo-3: #1B355E;
+  --lilas: #F1EEE8;
+  --lilas-2: #D6E0EE;
+  --amarelo: #FFFFFF;
+  --amarelo-2: #ECE6F5;
+  --tinta: #1E1B2E;
+  --cinza: #5A5670;
+  --destaque: #5B2C8F;
+  --destaque-2: #6E3CA6;
+  --verde: #25D366;
+  --branco: #FFFFFF;
+  --vermelho: #E5252A;
+  --errado: #B42318;
+  --font: "Poppins", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --max: 1080px;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; font-family: var(--font); color: var(--tinta); background: var(--branco); font-size: 16px; line-height: 1.6; }
+img { max-width: 100%; height: auto; display: block; }
+h1, h2, h3 { line-height: 1.12; text-wrap: balance; margin: 0; letter-spacing: -0.02em; }
+p { margin: 0; }
+a { color: inherit; }
+.wrap { max-width: var(--max); margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 13px 26px; border-radius: 999px; border: 2px solid transparent; font: 700 15.5px/1.2 var(--font); text-decoration: none; cursor: pointer; text-align: center; transition: transform .15s ease, background .15s ease; }
+.btn:hover { transform: translateY(-1px); }
+.btn:focus-visible, input:focus-visible { outline: 3px solid var(--destaque); outline-offset: 3px; }
+.btn-amarelo { background: var(--amarelo); color: var(--roxo); }
+.btn-destaque { background: var(--destaque); color: #FFFFFF; }
+.btn-destaque:hover { background: var(--destaque-2); }
+.btn-whats { background: var(--verde); color: #0B3D21; }
+.btn-whats:hover { background: #2EE574; }
+.btn-amarelo:hover { background: var(--amarelo-2); }
+.btn-contorno { border-color: rgba(255,255,255,.5); color: var(--branco); background: transparent; }
+.btn-contorno:hover { border-color: var(--branco); }
+.btn-roxo { background: var(--roxo); color: var(--branco); }
+.btn-roxo:hover { background: var(--roxo-2); }
+
+/* topo */
+.topo { background: var(--roxo); color: var(--branco); }
+.topo .wrap { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-block: 16px; flex-wrap: wrap; }
+.marca { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 15px; text-decoration: none; }
+.marca-selo { width: 34px; height: 34px; border-radius: 10px; background: var(--amarelo); display: grid; place-items: center; }
+.btn-login { min-height: 40px; padding: 8px 18px; font-size: 14px; }
+
+/* hero */
+.hero { background: var(--roxo); color: var(--branco); padding-block: 36px 72px; position: relative; overflow: hidden; }
+.hero::after { content: ""; position: absolute; right: -140px; top: -160px; width: 520px; height: 520px; border-radius: 50%; background: radial-gradient(circle, rgba(91,44,143,.55), rgba(91,44,143,0) 70%); pointer-events: none; }
+.hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: 40px; align-items: center; }
+.ao-vivo { display: inline-flex; align-items: center; gap: 10px; background: var(--amarelo); color: var(--roxo); font-weight: 800; font-size: 14px; letter-spacing: .06em; padding: 8px 18px; border-radius: 999px; }
+.ao-vivo i { width: 10px; height: 10px; border-radius: 50%; background: var(--vermelho); }
+.hero h1 { font-size: clamp(44px, 8vw, 84px); font-weight: 800; margin-top: 20px; line-height: .98; }
+.hero h1 em { font-style: normal; color: var(--amarelo); display: block; }
+.hero .sub { margin-top: 18px; font-size: 22px; font-weight: 700; }
+.hero .quando { margin-top: 6px; color: var(--lilas-2); font-size: 17px; }
+.hero .acoes { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+.foto { justify-self: center; width: min(100%, 340px); }
+.foto img { width: 100%; height: auto; border-radius: 26px; aspect-ratio: 620 / 645; object-fit: cover; box-shadow: 0 30px 70px rgba(10,2,35,.5); }
+
+/* aviso */
+.aviso { background: var(--amarelo); color: var(--roxo); }
+.aviso .wrap { padding-block: 16px; display: flex; gap: 10px 24px; justify-content: center; flex-wrap: wrap; font-weight: 700; font-size: 15px; text-align: center; }
+
+/* mega aulão */
+.mega { background: linear-gradient(135deg, #22095C 0%, #4B1FB0 100%); color: var(--branco); border-top: 6px solid var(--amarelo); border-bottom: 6px solid var(--amarelo); }
+.mega .wrap { padding-block: 36px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 20px 40px; align-items: center; }
+.mega .selo { display: inline-block; background: var(--vermelho); color: var(--branco); font-weight: 800; font-size: 13px; letter-spacing: .1em; padding: 6px 14px; border-radius: 999px; }
+.mega h2 { font-size: clamp(32px, 5.5vw, 58px); font-weight: 800; line-height: 1; margin-top: 14px; color: var(--amarelo); }
+.mega p { margin-top: 12px; font-size: 17px; color: var(--lilas-2); max-width: 40em; }
+.mega p strong { color: var(--branco); }
+.mega .quando-mega { background: var(--amarelo); color: var(--roxo); border-radius: 22px; padding: 18px 26px; text-align: center; font-weight: 800; line-height: 1.15; }
+.mega .quando-mega span { display: block; font-size: 15px; letter-spacing: .08em; }
+.mega .quando-mega b { display: block; font-size: 40px; }
+.mega .quando-mega small { display: block; font-size: 16px; font-weight: 700; }
+@media (max-width: 860px) { .mega .wrap { grid-template-columns: minmax(0, 1fr); } .mega .quando-mega { justify-self: start; } }
+
+/* aulas */
+.secao { padding-block: 72px; }
+.secao-lilas { background: var(--lilas); }
+.eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--roxo-2); }
+.secao h2 { font-size: clamp(28px, 4vw, 42px); font-weight: 800; color: var(--roxo); margin-top: 10px; }
+.secao .intro { margin-top: 12px; color: var(--cinza); font-size: 16.5px; max-width: 42em; }
+.aulas { list-style: none; padding: 0; margin: 36px 0 0; display: grid; gap: 12px; }
+.aula { display: grid; grid-template-columns: 44px 112px minmax(0, 1fr) auto; gap: 14px; align-items: center; background: var(--branco); border-radius: 18px; padding: 14px 16px; border: 1.5px solid var(--lilas-2); }
+.aula .num { font-weight: 800; font-size: 20px; color: var(--roxo-2); text-align: center; }
+.aula .data { background: var(--roxo); color: var(--branco); font-weight: 700; font-size: 13.5px; border-radius: 999px; padding: 6px 10px; text-align: center; white-space: nowrap; }
+.aula .tema { font-weight: 600; font-size: 15.5px; color: var(--tinta); }
+.aula .tema small { display: block; font-weight: 500; font-size: 12.5px; color: var(--cinza); margin-top: 2px; }
+.aula .acao { display: flex; justify-content: flex-end; }
+.aula .btn { min-height: 42px; padding: 9px 18px; font-size: 14px; }
+.tag { font-size: 12px; font-weight: 700; letter-spacing: .04em; border-radius: 999px; padding: 7px 14px; white-space: nowrap; }
+.tag-breve { background: var(--lilas); color: var(--cinza); }
+.aula.hoje { background: var(--amarelo); border-color: var(--amarelo); }
+.aula.hoje .data { background: var(--roxo); }
+.aula.hoje .tema small { color: var(--roxo); }
+.aula.passou .data { background: var(--roxo-2); }
+.aula.adiada .data { background: var(--cinza); text-decoration: line-through; }
+.aula.adiada .tema small { color: var(--vermelho); font-weight: 700; }
+.tag-adiada { background: #FDE3E4; color: var(--vermelho); }
+.aula.mega-aula { background: var(--roxo); border-color: var(--amarelo); border-width: 3px; }
+.aula.mega-aula .num { color: var(--amarelo); }
+.aula.mega-aula .data { background: var(--amarelo); color: var(--roxo); }
+.aula.mega-aula .tema { color: var(--branco); }
+.aula.mega-aula .tema small { color: var(--amarelo); font-weight: 700; }
+
+/* cta */
+.cta { background: var(--roxo); color: var(--branco); border-radius: 28px; padding: 40px; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 32px; align-items: center; }
+.cta h2 { color: var(--branco); margin-top: 8px; }
+.cta .eyebrow { color: var(--amarelo); }
+.cta ul { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 10px; color: var(--lilas-2); }
+.cta li { display: flex; gap: 10px; }
+.cta li::before { content: ""; flex: none; width: 20px; height: 20px; margin-top: 3px; border-radius: 6px; background: var(--amarelo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2324477A' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 13px no-repeat; }
+.preco { background: rgba(255,255,255,.08); border-radius: 20px; padding: 26px; display: grid; gap: 10px; text-align: center; }
+.preco .de { font-size: 14px; color: var(--lilas-2); }
+.preco strong { font-size: 48px; font-weight: 800; color: var(--amarelo); line-height: 1; }
+.preco .ate { font-size: 13.5px; color: var(--lilas-2); }
+.preco .btn { width: 100%; }
+
+/* modal */
+dialog { border: 0; padding: 0; border-radius: 24px; width: min(440px, calc(100% - 32px)); box-shadow: 0 30px 80px rgba(10,2,35,.5); }
+dialog::backdrop { background: rgba(19,40,74,.75); }
+.modal { padding: 28px; display: grid; gap: 14px; }
+.modal h2 { font-size: 22px; font-weight: 800; color: var(--roxo); }
+.modal .apoio { font-size: 14px; color: var(--cinza); }
+.modal form { display: grid; gap: 12px; }
+.modal label { font-size: 13px; font-weight: 600; color: var(--roxo); display: grid; gap: 6px; }
+.modal input[type=text], .modal input[type=email], .modal input[type=tel] { width: 100%; font: 500 16px var(--font); color: var(--tinta); padding: 13px 15px; border: 1.5px solid var(--lilas-2); border-radius: 12px; }
+.modal input[aria-invalid=true] { border-color: var(--errado); }
+.consent { display: flex !important; gap: 10px; align-items: flex-start; font-size: 12.5px !important; font-weight: 400 !important; color: var(--cinza) !important; line-height: 1.5; }
+.consent input { margin-top: 3px; width: 18px; height: 18px; accent-color: var(--roxo-2); flex: none; }
+.erro { font-size: 13px; color: var(--errado); }
+.modal .btn { width: 100%; }
+.fechar { justify-self: end; background: none; border: 0; font: 600 14px var(--font); color: var(--cinza); cursor: pointer; padding: 4px; }
+
+footer { background: #13284A; color: var(--lilas-2); font-size: 13px; }
+footer .wrap { padding-block: 34px; display: grid; gap: 12px; }
+footer h3 { font-size: 14px; color: var(--branco); letter-spacing: 0; }
+
+@media (max-width: 860px) {
+  .hero .wrap, .cta { grid-template-columns: minmax(0, 1fr); }
+  .foto { width: min(100%, 240px); justify-self: start; }
+  .cta { padding: 28px 20px; }
+  .secao { padding-block: 56px; }
+}
+@media (max-width: 640px) {
+  .aula { grid-template-columns: 34px minmax(0, 1fr); gap: 8px 12px; padding: 14px; }
+  .aula .num { grid-row: span 3; align-self: start; padding-top: 4px; }
+  .aula .data { justify-self: start; }
+  .aula .acao { justify-content: flex-start; }
+  .hero .acoes .btn { width: 100%; }
+}
+
+.hero h1 em { color: #D9C8F0; }
+.ao-vivo { background: #FFFFFF; color: var(--destaque); }
+.hero .quando strong { color: #FFFFFF; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.chips span { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25); border-radius: 999px; padding: 6px 14px; font-size: 13.5px; font-weight: 600; }
+.aviso { background: var(--destaque); color: #FFFFFF; }
+.aula { grid-template-columns: 44px 128px minmax(0, 1fr) auto; }
+.aula .data { background: var(--roxo); }
+.aula.agora { background: var(--destaque); border-color: var(--destaque); }
+.aula.agora .num, .aula.agora .tema, .aula.agora .tema small { color: #FFFFFF; }
+.aula.agora .data { background: #FFFFFF; color: var(--destaque); }
+.aula.agora .tema small { font-weight: 700; }
+.aula.passou .data { background: var(--roxo-2); }
+.aula .tema b { color: var(--destaque); }
+.pausa { list-style: none; text-align: center; font-size: 13.5px; font-weight: 600; color: var(--cinza); padding: 4px 0; }
+.pausa span { background: #FFFFFF; border: 1.5px dashed var(--lilas-2); border-radius: 999px; padding: 6px 16px; display: inline-block; }
+.cta { background: linear-gradient(135deg, #24477A 0%, #3A69A6 60%, #5B2C8F 140%); }
+.cta .eyebrow { color: #D9C8F0; }
+.cta li::before { background-color: #FFFFFF; }
+.preco strong { color: #FFFFFF; font-size: 30px; line-height: 1.15; }
+.preco .btn-destaque { width: 100%; }
+.grupo { background: #E9F9EF; border: 2px solid var(--verde); border-radius: 24px; padding: 26px 28px; display: flex; gap: 18px 28px; align-items: center; justify-content: space-between; flex-wrap: wrap; margin-top: 24px; }
+.grupo h3 { font-size: 21px; color: #0B3D21; }
+.grupo p { color: #1F5A35; font-size: 15px; margin-top: 4px; }
+.modal h2 { color: var(--roxo); }
+.modal-ok-acoes { display: grid; gap: 10px; margin-top: 16px; }
+.consent input { accent-color: var(--destaque); }
+@media (max-width: 640px) { .aula { grid-template-columns: 34px minmax(0, 1fr); } .grupo .btn { width: 100%; } .hero .acoes .btn { width: 100%; } }
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="/">
+      <span class="marca-selo" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#24477A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+      Prof. Rodrigo Francelino
+    </a>
+    <a class="btn btn-amarelo btn-login" href="https://app.nutror.com" target="_blank" rel="noopener">Área do aluno</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="ao-vivo"><i aria-hidden="true"></i>AO VIVO · SÁBADO, 19/12</span>
+      <h1>Maratona <em>SES-DF</em></h1>
+      <p class="sub">6 aulas seguidas, das 10h às 16h</p>
+      <p class="quando">Os conhecimentos gerais do edital da Secretaria de Saúde, <strong>ao vivo e de graça</strong> no YouTube do Prof. Rodrigo Francelino.</p>
+      <div class="chips"><span>LODF</span><span>LC 840/2011</span><span>Realidade do DF e RIDE</span><span>II PDPM</span><span>Maria da Penha</span><span>SUS: Lei 8.080</span></div>
+      <div class="acoes">
+        <button class="btn btn-destaque" type="button" id="btn-inscricao">Quero participar da Maratona</button>
+        <a class="btn btn-contorno" href="#aulas">Ver a grade das aulas</a>
+      </div>
+    </div>
+    <figure class="foto" style="margin:0">
+      <img src="/ses-df/professor-francelino.jpg" alt="Prof. Rodrigo Francelino sorrindo, de braços cruzados" width="620" height="645">
+    </figure>
+  </div>
+</section>
+
+<div class="aviso">
+  <div class="wrap">
+    <span>Sábado, 19/12, das 10h às 16h</span>
+    <span>Gratuito e ao vivo no YouTube</span>
+    <span>Material de cada aula grátis aqui na página</span>
+  </div>
+</div>
+
+<section class="secao secao-lilas" id="aulas">
+  <div class="wrap">
+    <p class="eyebrow">Grade da Maratona</p>
+    <h2>6 aulas, uma depois da outra</h2>
+    <p class="intro">As aulas foram organizadas para fazer sentido em sequência: o II PDPM e a Lei Maria da Penha vêm juntos, porque os dois tratam da política para as mulheres. O material de cada aula fica disponível aqui assim que a aula acontece.</p>
+    <ol class="aulas" id="lista-aulas"></ol>
+    <div class="grupo">
+      <div>
+        <h3>O link da live sai no grupo de estudos</h3>
+        <p>Entre no Grupo de Estudos SES-DF no WhatsApp para receber o link de cada aula e os avisos da Maratona.</p>
+      </div>
+      <a class="btn btn-whats" href="https://chat.whatsapp.com/E5sLoFkMEOFCTr5tl7LxzF" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.7 2.6 4.1 3.6 1.5.7 2.1.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.3-.2z"/></svg>Entrar no grupo de estudos</a>
+    </div>
+  </div>
+</section>
+
+<section class="secao" id="programa">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <p class="eyebrow">Depois da Maratona</p>
+        <h2>Continue com o Programa de Metas SES-DF</h2>
+        <ul>
+          <li>Estudo organizado em metas, tópico por tópico do edital</li>
+          <li>Primeira meta em 04/01/2027</li>
+          <li>Com o Prof. Rodrigo Francelino até a prova, em 02/05/2027</li>
+        </ul>
+      </div>
+      <div class="preco">
+        <span class="de">Programa de Metas SES-DF</span>
+        <strong>Garanta sua vaga</strong>
+        <a class="btn btn-amarelo" href="https://chk.eduzz.com/7WXGOYZY0A?a=38704104" target="_blank" rel="noopener">Quero fazer parte</a>
+        <a class="btn btn-contorno" href="/ses-df/">Edital verticalizado grátis</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <h3 id="privacidade">Política de privacidade</h3>
+    <p>Os dados informados no cadastro (nome, WhatsApp e e-mail) são usados exclusivamente para enviar os materiais e comunicações sobre o Programa de Metas e outros materiais do Prof. Rodrigo Francelino. Os dados não são vendidos nem compartilhados com terceiros. Você pode pedir a exclusão dos seus dados a qualquer momento pelo e-mail contato@programademetas.com.br, conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018).</p>
+    <p>© 2026 Prof. Rodrigo Francelino. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<dialog id="modal" aria-labelledby="modal-titulo">
+  <div class="modal">
+    <button class="fechar" type="button" id="fechar">Fechar ✕</button>
+    <div id="modal-form">
+      <h2 id="modal-titulo">Participe da Maratona SES-DF</h2>
+      <p class="apoio" id="modal-apoio">Cadastro rápido, feito uma única vez. Você recebe os avisos da Maratona e libera o material de todas as aulas.</p>
+      <form id="form-lead" novalidate style="margin-top:16px">
+        <label for="nome">Seu nome
+          <input type="text" id="nome" autocomplete="name" placeholder="Como você quer ser chamado" required>
+        </label>
+        <label for="whatsapp">WhatsApp com DDD
+          <input type="tel" id="whatsapp" autocomplete="tel" inputmode="tel" placeholder="(61) 90000-0000" required>
+        </label>
+        <label for="email">Seu melhor e-mail
+          <input type="email" id="email" autocomplete="email" placeholder="voce@email.com" required>
+        </label>
+        <label class="consent" for="consentimento">
+          <input type="checkbox" id="consentimento" required>
+          <span>Aceito receber os materiais e outras comunicações do Prof. Rodrigo Francelino por e-mail e WhatsApp, conforme a <a href="#privacidade">política de privacidade</a>.</span>
+        </label>
+        <p class="erro" id="erro" role="alert" hidden></p>
+        <button class="btn btn-destaque" type="submit" id="enviar">Confirmar participação</button>
+      </form>
+    </div>
+    <div id="modal-ok" hidden>
+      <h2 id="ok-titulo">Inscrição confirmada!</h2>
+      <p class="apoio" id="ok-apoio" style="margin-top:8px">Agora entre no grupo de estudos: é por lá que sai o link de cada aula da Maratona.</p>
+      <div class="modal-ok-acoes">
+        <a class="btn btn-whats" href="https://chat.whatsapp.com/E5sLoFkMEOFCTr5tl7LxzF" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.7 2.6 4.1 3.6 1.5.7 2.1.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.3-.2z"/></svg>Entrar no grupo de estudos</a>
+        <a class="btn btn-destaque" id="ok-link" href="#" target="_blank" rel="noopener" hidden>Baixar o material</a>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<script>
+// URL do Google Apps Script que grava os cadastros na planilha "Leads Programa de Metas".
+const ENDPOINT = "https://script.google.com/macros/s/AKfycbyKwInHuHjVgyLiNNXdWt0JHvTwyjedyXyjyUOLcj2nTXrRFjAqoJGHogD3mNXhU6c9Tw/exec";
+const DATA = "2026-12-19";
+
+// Para liberar o material de uma aula: coloque o PDF nesta pasta e preencha "arquivo" com o nome do arquivo.
+const AULAS = [
+  { n: 1, ini: 10, tema: "Lei Orgânica do DF", arquivo: "" },
+  { n: 2, ini: 11, tema: "LC 840/2011: Regime Jurídico dos Servidores do DF", arquivo: "" },
+  { n: 3, ini: 12, tema: "Realidade do DF e RIDE", arquivo: "" },
+  { n: 4, ini: 13, tema: "II Plano Distrital de Políticas para as Mulheres (II PDPM)", arquivo: "", pausaAntes: true },
+  { n: 5, ini: 14, tema: "Lei Maria da Penha", arquivo: "" },
+  { n: 6, ini: 15, tema: "SUS: Lei 8.080/1990", arquivo: "" },
+];
+
+(function () {
+  const agora = new Date();
+  const hojeISO = agora.toLocaleDateString("sv-SE", { timeZone: "America/Sao_Paulo" });
+  const hora = Number(agora.toLocaleString("en-US", { timeZone: "America/Sao_Paulo", hour: "numeric", hour12: false })) % 24;
+  const lista = document.getElementById("lista-aulas");
+  const modal = document.getElementById("modal");
+  let aulaAtual = null;
+
+  function lerCadastro() { try { return localStorage.getItem("pm_maratona_sesdf_lead") === "1"; } catch (e) { return false; } }
+  function gravarCadastro() { try { localStorage.setItem("pm_maratona_sesdf_lead", "1"); } catch (e) {} }
+
+  AULAS.forEach(a => {
+    if (a.pausaAntes) {
+      const p = document.createElement("li"); p.className = "pausa";
+      p.innerHTML = "<span>Pausa rápida para o almoço</span>"; lista.appendChild(p);
+    }
+    let status = "futura";
+    if (hojeISO > DATA || (hojeISO === DATA && hora >= a.ini + 1)) status = "passou";
+    else if (hojeISO === DATA && hora === a.ini) status = "agora";
+    const li = document.createElement("li");
+    li.className = "aula" + (status === "agora" ? " agora" : status === "passou" ? " passou" : "");
+    const legenda = status === "agora" ? "AO VIVO AGORA no YouTube" : status === "passou" ? "Aula já realizada" : "Sábado, 19/12, ao vivo";
+    li.innerHTML = `<span class="num">${String(a.n).padStart(2, "0")}</span>
+      <span class="data">${a.ini}h às ${a.ini + 1}h</span>
+      <span class="tema">${a.tema}<small>${legenda}</small></span>
+      <span class="acao"></span>`;
+    const acao = li.querySelector(".acao");
+    if (a.arquivo) {
+      const b = document.createElement("button");
+      b.className = "btn " + (status === "agora" ? "btn-amarelo" : "btn-destaque");
+      b.type = "button"; b.textContent = "Baixar material";
+      b.addEventListener("click", () => pedir(a));
+      acao.appendChild(b);
+    } else {
+      acao.innerHTML = '<span class="tag tag-breve">Material no dia da aula</span>';
+    }
+    lista.appendChild(li);
+  });
+
+  function baixar(a) {
+    const link = document.createElement("a");
+    link.href = a.arquivo; link.download = ""; document.body.appendChild(link); link.click(); link.remove();
+  }
+  function abrir() { if (typeof modal.showModal === "function") modal.showModal(); else modal.setAttribute("open", ""); }
+
+  function pedir(a) {
+    aulaAtual = a;
+    if (a && lerCadastro()) { baixar(a); return; }
+    document.getElementById("modal-form").hidden = false;
+    document.getElementById("modal-ok").hidden = true;
+    document.getElementById("modal-titulo").textContent = a ? "Material da Aula " + String(a.n).padStart(2, "0") : "Participe da Maratona SES-DF";
+    abrir();
+  }
+  document.getElementById("btn-inscricao").addEventListener("click", () => {
+    if (lerCadastro()) {
+      document.getElementById("modal-form").hidden = true;
+      document.getElementById("modal-ok").hidden = false;
+      document.getElementById("ok-titulo").textContent = "Você já está inscrito!";
+      document.getElementById("ok-link").hidden = true;
+      abrir(); return;
+    }
+    pedir(null);
+  });
+  document.getElementById("fechar").addEventListener("click", () => modal.close ? modal.close() : modal.removeAttribute("open"));
+
+  const form = document.getElementById("form-lead");
+  const erro = document.getElementById("erro");
+  const btn = document.getElementById("enviar");
+  const tel = document.getElementById("whatsapp");
+  tel.addEventListener("input", function () {
+    let d = tel.value.replace(/\D/g, "").replace(/^0+/, "").replace(/^55(?=\d{10,11}$)/, "").slice(0, 11);
+    if (d.length > 6) tel.value = "(" + d.slice(0, 2) + ") " + d.slice(2, d.length - 4) + "-" + d.slice(-4);
+    else if (d.length > 2) tel.value = "(" + d.slice(0, 2) + ") " + d.slice(2);
+    else tel.value = d;
+  });
+  function mostrarErro(msg, campo) {
+    erro.textContent = msg; erro.hidden = false;
+    if (campo) { campo.setAttribute("aria-invalid", "true"); campo.focus(); }
+  }
+  form.addEventListener("submit", async function (ev) {
+    ev.preventDefault();
+    erro.hidden = true;
+    form.querySelectorAll("[aria-invalid]").forEach(el => el.removeAttribute("aria-invalid"));
+    const nome = document.getElementById("nome"), email = document.getElementById("email"), cons = document.getElementById("consentimento");
+    const digitos = tel.value.replace(/\D/g, "").replace(/^0+/, "").replace(/^55(?=\d{10,11}$)/, "");
+    if (nome.value.trim().length < 2) return mostrarErro("Digite seu nome.", nome);
+    if (digitos.length !== 11 || digitos[2] !== "9") return mostrarErro("Digite seu WhatsApp com DDD e o 9 na frente, por exemplo (61) 99999-9999.", tel);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) return mostrarErro("Digite um e-mail válido, por exemplo voce@email.com.", email);
+    if (!cons.checked) return mostrarErro("Marque a caixa de autorização para continuar.", cons);
+    btn.disabled = true; btn.textContent = "Confirmando...";
+    const dados = new URLSearchParams({
+      nome: nome.value.trim(), whatsapp: digitos, email: email.value.trim(),
+      origem: "maratona-sesdf", pagina: location.origin + location.pathname + (aulaAtual ? "#aula-" + String(aulaAtual.n).padStart(2, "0") : "#inscricao")
+    });
+    try { await fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: dados }); } catch (e) { /* segue mesmo assim */ }
+    gravarCadastro();
+    btn.disabled = false; btn.textContent = "Confirmar participação";
+    const primeiro = nome.value.trim().split(" ")[0];
+    document.getElementById("modal-form").hidden = true;
+    document.getElementById("modal-ok").hidden = false;
+    const okLink = document.getElementById("ok-link");
+    if (aulaAtual) {
+      document.getElementById("ok-titulo").textContent = primeiro + ", material liberado!";
+      document.getElementById("ok-apoio").textContent = "O download começou. Entre também no grupo de estudos para receber os avisos da Maratona.";
+      okLink.href = aulaAtual.arquivo; okLink.hidden = false;
+      baixar(aulaAtual);
+    } else {
+      document.getElementById("ok-titulo").textContent = primeiro + ", inscrição confirmada!";
+      okLink.hidden = true;
+    }
+  });
+})();
+</script>
+</body>
+</html>
