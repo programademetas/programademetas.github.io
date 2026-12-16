@@ -204,16 +204,16 @@ const FORMS_URL = "https://docs.google.com/forms/d/e/1FAIpQLScC8gqYj_YegDAS1QJX8
   const form = document.getElementById("form-lead"), erro = document.getElementById("erro"), btn = document.getElementById("enviar");
   const tel = document.getElementById("whatsapp");
   tel.addEventListener("input", function () {
-    let d = tel.value.replace(/\D/g, "").slice(0, 11);
+    let d = tel.value.replace(/\D/g, "").replace(/^0+/, "").replace(/^55(?=\d{10,11}$)/, "").slice(0, 11);
     tel.value = d.length > 6 ? "(" + d.slice(0, 2) + ") " + d.slice(2, d.length - 4) + "-" + d.slice(-4) : d.length > 2 ? "(" + d.slice(0, 2) + ") " + d.slice(2) : d;
   });
   function falha(msg, campo) { erro.textContent = msg; erro.hidden = false; if (campo) campo.focus(); }
   form.addEventListener("submit", async function (ev) {
     ev.preventDefault(); erro.hidden = true;
-    const nome = document.getElementById("nome").value.trim(), email = document.getElementById("email").value.trim(), dig = tel.value.replace(/\D/g, "");
+    const nome = document.getElementById("nome").value.trim(), email = document.getElementById("email").value.trim(), dig = tel.value.replace(/\D/g, "").replace(/^0+/, "").replace(/^55(?=\d{10,11}$)/, "");
     if (nome.length < 2) return falha("Digite seu nome.", document.getElementById("nome"));
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return falha("Digite um e-mail válido.", document.getElementById("email"));
-    if (dig.length < 10) return falha("Digite seu WhatsApp com DDD.", tel);
+    if (dig.length !== 11 || dig[2] !== "9") return falha("Digite seu WhatsApp com DDD e o 9 na frente, por exemplo (61) 99999-9999.", tel);
     if (!document.getElementById("consentimento").checked) return falha("Marque a caixa de autorização.", document.getElementById("consentimento"));
     btn.disabled = true; btn.textContent = "Garantindo sua vaga...";
     try { await fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: new URLSearchParams({ nome, whatsapp: dig, email, origem: "desafio-21-dias", pagina: location.href }) }); } catch (e) {}
