@@ -108,6 +108,13 @@ a { color: inherit; }
 .prog-ms .btn-cta { background: var(--menta); color: var(--petroleo); }
 .prog-ms .btn-cta:hover { background: #6BE2B3; }
 
+.prog-sesdf { background: #3A69A6; grid-column: 1 / -1; }
+.prog-sesdf::after { background: radial-gradient(circle, #5B2C8F, transparent 70%); opacity: .9; }
+.prog-sesdf .status { background: #F1EEE8; color: #5B2C8F; }
+.prog-sesdf .dados strong { color: #F1EEE8; }
+.prog-sesdf .btn-cta { background: #5B2C8F; color: #FFFFFF; }
+.prog-sesdf .btn-cta:hover { background: #6E3CA6; }
+
 /* em breve: paletas inspiradas nas marcas */
 .breve-titulo { margin-top: 48px; font-size: 20px; font-weight: 800; }
 .programas-breve { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 18px; }
@@ -236,6 +243,19 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
           <a class="btn btn-contorno" href="/ministerio-da-saude/">Baixar edital verticalizado</a>
         </div>
       </article>
+      <article class="prog prog-sesdf">
+        <span class="status">Saiu o edital!</span>
+        <h3>SES-DF 2026<span>Especialista em Saúde · Banca Cebraspe</span></h3>
+        <p>Edital publicado em 16/12/2026, com 25 especialidades de nível superior. Baixe grátis o edital verticalizado com todo o conteúdo em checklist.</p>
+        <div class="dados">
+          <div><strong>02/05</strong><span>data da prova</span></div>
+          <div><strong>2.379</strong><span>vagas (322 imediatas)</span></div>
+          <div><strong>Grátis</strong><span>edital verticalizado</span></div>
+        </div>
+        <div class="acoes">
+          <a class="btn btn-cta" href="/ses-df/">Baixar edital verticalizado</a>
+        </div>
+      </article>
     </div>
 
     <h3 class="breve-titulo">Em breve</h3>
@@ -250,12 +270,6 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
         <span class="status">Em breve</span>
         <h3>Banco do Brasil<span>Banco do Brasil S.A.</span></h3>
         <p>Programa de Metas para o concurso do Banco do Brasil, com questões comentadas e cronograma até a prova.</p>
-      </article>
-
-      <article class="prog prog-breve prog-ses">
-        <span class="status">Em breve</span>
-        <h3>SES-DF<span>Secretaria de Estado de Saúde do DF</span></h3>
-        <p>Programa de Metas para o concurso da Secretaria de Saúde, com questões comentadas e cronograma até a prova.</p>
       </article>
     </div>
 
