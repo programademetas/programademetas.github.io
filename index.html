@@ -108,12 +108,28 @@ a { color: inherit; }
 .prog-ms .btn-cta { background: var(--menta); color: var(--petroleo); }
 .prog-ms .btn-cta:hover { background: #6BE2B3; }
 
-.prog-sesdf { background: #3A69A6; grid-column: 1 / -1; }
-.prog-sesdf::after { background: radial-gradient(circle, #5B2C8F, transparent 70%); opacity: .9; }
-.prog-sesdf .status { background: #F1EEE8; color: #5B2C8F; }
-.prog-sesdf .dados strong { color: #F1EEE8; }
-.prog-sesdf .btn-cta { background: #5B2C8F; color: #FFFFFF; }
-.prog-sesdf .btn-cta:hover { background: #6E3CA6; }
+.prog-sesdf { background: linear-gradient(135deg, #24477A 0%, #3A69A6 60%, #5B2C8F 140%); grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 36px; align-items: center; padding: 36px; box-shadow: 0 18px 44px rgba(36,71,122,.28); }
+.prog-sesdf::after { display: none; }
+.sesdf-txt { display: flex; flex-direction: column; gap: 18px; }
+.prog-sesdf .status { background: #FFFFFF; color: #5B2C8F; }
+.prog-sesdf .status::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #E53935; margin-right: 8px; vertical-align: middle; box-shadow: 0 0 0 3px rgba(229,57,53,.2); }
+.prog-sesdf h3 { font-size: 34px; }
+.prog-sesdf .dados strong { color: #FFFFFF; }
+.prog-sesdf .acoes { margin-top: 4px; }
+.prog-sesdf .btn-cta { background: #FFFFFF; color: #24477A; }
+.prog-sesdf .btn-cta:hover { background: #F1EEE8; }
+.btn-compra-ses { background: #5B2C8F; color: #FFFFFF; }
+.btn-compra-ses:hover { background: #6E3CA6; }
+.sesdf-video { position: relative; display: block; border-radius: 18px; overflow: hidden; background: #1B355E; text-decoration: none; box-shadow: 0 16px 40px rgba(0,0,0,.35); outline: 3px solid rgba(255,255,255,.25); }
+.sesdf-video img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; transition: transform .3s ease; }
+.sesdf-video:hover img { transform: scale(1.03); }
+.video-legenda { position: relative; display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: #1B355E; color: #FFFFFF; font-size: 15px; line-height: 1.25; }
+.video-legenda small { display: block; font-size: 12.5px; opacity: .85; }
+.sesdf-video .play { flex: none; width: 48px; height: 48px; border-radius: 50%; background: #E53935; color: #FFFFFF; display: grid; place-items: center; box-shadow: 0 6px 18px rgba(0,0,0,.35); transition: transform .2s ease; }
+.sesdf-video:hover .play { transform: scale(1.1); }
+.sesdf-video .play svg { width: 22px; height: 22px; margin-left: 3px; }
+.prog-sesdf .acoes .btn { padding-inline: 22px; }
+@media (max-width: 860px) { .prog-sesdf { grid-template-columns: 1fr; padding: 26px; gap: 24px; } .prog-sesdf h3 { font-size: 28px; } .sesdf-video { order: -1; } }
 
 /* em breve: paletas inspiradas nas marcas */
 .breve-titulo { margin-top: 48px; font-size: 20px; font-weight: 800; }
@@ -214,19 +230,24 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
 
     <div class="programas">
       <article class="prog prog-sesdf">
-        <span class="status">Saiu o edital!</span>
-        <h3>SES-DF 2026<span>Especialista em Saúde · Banca Cebraspe</span></h3>
-        <p>Edital publicado em 16/12/2026, com 25 especialidades de nível superior. Baixe grátis o edital verticalizado com todo o conteúdo em checklist.</p>
-        <div class="dados">
-          <div><strong>02/05</strong><span>data da prova</span></div>
-          <div><strong>2.379</strong><span>vagas (322 imediatas)</span></div>
-          <div><strong>Grátis</strong><span>edital verticalizado</span></div>
+        <div class="sesdf-txt">
+          <span class="status">Saiu o edital!</span>
+          <h3>SES-DF 2026<span>Especialista em Saúde · Banca Cebraspe</span></h3>
+          <p>O edital foi publicado em 16/12/2026, com 25 especialidades de nível superior. Assista à análise completa do Prof. Rodrigo Francelino e baixe grátis o edital verticalizado.</p>
+          <div class="dados">
+            <div><strong>2.379</strong><span>vagas (322 imediatas)</span></div>
+            <div><strong>R$ 4.191</strong><span>por 20h semanais</span></div>
+            <div><strong>02/05</strong><span>data da prova</span></div>
+          </div>
+          <div class="acoes">
+            <a class="btn btn-cta" href="/ses-df/#analise">Entenda tudo sobre o edital</a>
+            <a class="btn btn-compra-ses" href="https://chk.eduzz.com/7WXGOYZY0A?a=38704104" target="_blank" rel="noopener">Garantir minha vaga</a>
+          </div>
         </div>
-        <div class="acoes">
-          <a class="btn btn-cta" href="https://chk.eduzz.com/7WXGOYZY0A?a=38704104" target="_blank" rel="noopener">Garantir minha vaga</a>
-          <a class="btn btn-contorno" href="/ses-df/">Baixar edital verticalizado</a>
-          <a class="btn btn-contorno" href="/ses-df/#analise">Assistir à análise do edital</a>
-        </div>
+        <a class="sesdf-video" href="/ses-df/#analise" aria-label="Assistir à análise do edital SES-DF">
+          <img src="/ses-df/capa-analise.jpg" alt="Análise do edital SES-DF com o Prof. Rodrigo Francelino" loading="lazy" width="1200" height="675">
+          <span class="video-legenda"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span><b>Assista à análise do edital</b><small>e baixe o edital verticalizado grátis</small></span></span>
+        </a>
       </article>
 
       <article class="prog prog-seedf">
