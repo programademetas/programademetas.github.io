@@ -129,6 +129,12 @@ a { color: inherit; }
 .sesdf-video:hover .play { transform: scale(1.1); }
 .sesdf-video .play svg { width: 22px; height: 22px; margin-left: 3px; }
 .prog-sesdf .acoes .btn { padding-inline: 22px; }
+.whats-ses { display: flex; align-items: center; gap: 14px; background: #25D366; color: #0B3D21; text-decoration: none; border-radius: 16px; padding: 12px 18px; box-shadow: 0 8px 22px rgba(0,0,0,.2); transition: transform .15s ease, background .15s ease; }
+.whats-ses:hover { background: #2EE574; transform: translateY(-2px); }
+.whats-ses svg { flex: none; width: 30px; height: 30px; color: #FFFFFF; background: #128C3E; border-radius: 50%; padding: 6px; box-sizing: content-box; }
+.whats-ses b { display: block; font-size: 16px; line-height: 1.2; }
+.whats-ses small { display: block; font-size: 13px; opacity: .85; }
+.whats-ses .seta { margin-left: auto; font-size: 30px; line-height: 1; font-weight: 700; }
 @media (max-width: 860px) { .prog-sesdf { grid-template-columns: 1fr; padding: 26px; gap: 24px; } .prog-sesdf h3 { font-size: 28px; } .sesdf-video { order: -1; } }
 
 /* em breve: paletas inspiradas nas marcas */
@@ -243,6 +249,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
             <a class="btn btn-cta" href="/ses-df/#analise">Entenda tudo sobre o edital</a>
             <a class="btn btn-compra-ses" href="https://chk.eduzz.com/7WXGOYZY0A?a=38704104" target="_blank" rel="noopener">Garantir minha vaga</a>
           </div>
+          <a class="whats-ses" href="https://chat.whatsapp.com/E5sLoFkMEOFCTr5tl7LxzF" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.7 2.6 4.1 3.6 1.5.7 2.1.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.3-.2z"/></svg><span><b>Faça parte do grupo de estudos</b><small>Programa de Metas SES-DF no WhatsApp, gratuito</small></span><span class="seta" aria-hidden="true">&rsaquo;</span></a>
         </div>
         <a class="sesdf-video" href="/ses-df/#analise" aria-label="Assistir à análise do edital SES-DF">
           <img src="/ses-df/capa-analise.jpg" alt="Análise do edital SES-DF com o Prof. Rodrigo Francelino" loading="lazy" width="1200" height="675">
