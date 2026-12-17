@@ -248,22 +248,9 @@ footer h3 { font-size: 14px; color: var(--branco); letter-spacing: 0; }
   <div class="wrap">
     <span>Ao vivo e gratuito no sábado, 19/12</span>
     <span>Gravações só para alunos do Programa de Metas</span>
-    <span>Degustação grátis: 150 questões comentadas</span>
+    <span>Material de cada aula grátis aqui na página</span>
   </div>
 </div>
-
-<section class="degust" id="degustacao">
-  <div class="wrap">
-    <div class="degust-card">
-      <div>
-        <p class="degust-selo">DEGUSTAÇÃO GRATUITA</p>
-        <h2>150 questões das 6 matérias da Maratona</h2>
-        <p>Uma meta completa no padrão do Programa de Metas: 25 questões de cada matéria, no formato certo ou errado do Cebraspe, com gabarito comentado. Resolva antes de sábado e acompanhe o professor resolvendo ao vivo.</p>
-      </div>
-      <button class="btn btn-destaque" type="button" id="btn-degust">Baixar a degustação grátis</button>
-    </div>
-  </div>
-</section>
 
 <section class="secao secao-lilas" id="aulas">
   <div class="wrap">
@@ -419,8 +406,6 @@ const AULAS = [
     document.getElementById("modal-titulo").textContent = a ? (a.n === 0 ? "Baixe a degustação grátis" : "Material da Aula " + String(a.n).padStart(2, "0")) : "Participe da Maratona SES-DF";
     abrir();
   }
-  const DEGUST = { n: 0, arquivo: "degustacao-programa-de-metas-ses-df.pdf", tag: "degustacao" };
-  document.getElementById("btn-degust").addEventListener("click", () => pedir(DEGUST));
   document.getElementById("btn-inscricao").addEventListener("click", () => {
     if (lerCadastro()) {
       document.getElementById("modal-form").hidden = true;
