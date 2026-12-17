@@ -258,7 +258,7 @@ footer h3 { font-size: 14px; color: var(--branco); letter-spacing: 0; }
       <div>
         <p class="degust-selo">DEGUSTAÇÃO GRATUITA</p>
         <h2>150 questões das 6 matérias da Maratona</h2>
-        <p>Uma meta completa no padrão do Programa de Metas, para você ver na prática como é o dia a dia do programa: 25 questões de cada matéria, no formato certo ou errado do Cebraspe, com gabarito comentado. Na Maratona, o professor resolve ao vivo algumas questões de cada matéria. As demais você confere pelo gabarito.</p>
+        <p>Uma meta completa no padrão do Programa de Metas, para você ver na prática como é o dia a dia do programa: 25 questões de cada matéria, no formato certo ou errado do Cebraspe, com gabarito comentado.</p>
       </div>
       <button class="btn btn-destaque" type="button" id="btn-degust">Baixar a degustação grátis</button>
     </div>
@@ -421,6 +421,7 @@ const AULAS = [
   }
   const DEGUST = { n: 0, arquivo: "degustacao-programa-de-metas-ses-df.pdf", tag: "degustacao" };
   document.getElementById("btn-degust").addEventListener("click", () => pedir(DEGUST));
+  if (location.hash === "#degustacao") setTimeout(() => pedir(DEGUST), 400);
   document.getElementById("btn-inscricao").addEventListener("click", () => {
     if (lerCadastro()) {
       document.getElementById("modal-form").hidden = true;
