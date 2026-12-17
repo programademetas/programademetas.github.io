@@ -200,6 +200,14 @@ footer h3 { font-size: 14px; color: var(--branco); letter-spacing: 0; }
 .cta-txt strong { color: #FFFFFF; }
 .link-edital { text-align: center; margin-top: 22px; color: var(--cinza); font-size: 15px; }
 .link-edital a { color: var(--destaque); font-weight: 700; }
+.degust { background: var(--lilas); padding-top: 48px; }
+.degust-card { background: #FFFFFF; border: 2px solid var(--destaque); border-radius: 24px; padding: 28px 32px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 18px 28px; align-items: center; box-shadow: 0 14px 36px rgba(36,71,122,.12); }
+.degust-selo { display: inline-block; background: var(--destaque); color: #FFFFFF; font-size: 12px; font-weight: 800; letter-spacing: .1em; padding: 5px 14px; border-radius: 999px; }
+.degust-card h2 { font-size: clamp(22px, 3vw, 30px); color: var(--roxo); margin: 10px 0 8px; }
+.degust-card p { color: var(--cinza); font-size: 15.5px; }
+.degust-card .degust-selo { color: #FFFFFF; font-size: 12px; }
+.degust + .secao { padding-top: 48px; }
+@media (max-width: 760px) { .degust-card { grid-template-columns: 1fr; padding: 22px; } .degust-card .btn { width: 100%; } }
 .ok-gravacoes { margin-top: 6px; font-size: 13px; color: var(--cinza); text-align: center; }
 .consent input { accent-color: var(--destaque); }
 @media (max-width: 640px) { .aula { grid-template-columns: 34px minmax(0, 1fr); } .grupo .btn { width: 100%; } .hero .acoes .btn { width: 100%; } }
@@ -240,9 +248,22 @@ footer h3 { font-size: 14px; color: var(--branco); letter-spacing: 0; }
   <div class="wrap">
     <span>Ao vivo e gratuito no sábado, 19/12</span>
     <span>Gravações só para alunos do Programa de Metas</span>
-    <span>Material de cada aula grátis aqui na página</span>
+    <span>Degustação grátis: 150 questões comentadas</span>
   </div>
 </div>
+
+<section class="degust" id="degustacao">
+  <div class="wrap">
+    <div class="degust-card">
+      <div>
+        <p class="degust-selo">DEGUSTAÇÃO GRATUITA</p>
+        <h2>150 questões das 6 matérias da Maratona</h2>
+        <p>Uma meta completa no padrão do Programa de Metas: 25 questões de cada matéria, no formato certo ou errado do Cebraspe, com gabarito comentado. Resolva antes de sábado e acompanhe o professor resolvendo ao vivo.</p>
+      </div>
+      <button class="btn btn-destaque" type="button" id="btn-degust">Baixar a degustação grátis</button>
+    </div>
+  </div>
+</section>
 
 <section class="secao secao-lilas" id="aulas">
   <div class="wrap">
@@ -395,9 +416,11 @@ const AULAS = [
     if (a && lerCadastro()) { baixar(a); return; }
     document.getElementById("modal-form").hidden = false;
     document.getElementById("modal-ok").hidden = true;
-    document.getElementById("modal-titulo").textContent = a ? "Material da Aula " + String(a.n).padStart(2, "0") : "Participe da Maratona SES-DF";
+    document.getElementById("modal-titulo").textContent = a ? (a.n === 0 ? "Baixe a degustação grátis" : "Material da Aula " + String(a.n).padStart(2, "0")) : "Participe da Maratona SES-DF";
     abrir();
   }
+  const DEGUST = { n: 0, arquivo: "degustacao-programa-de-metas-ses-df.pdf", tag: "degustacao" };
+  document.getElementById("btn-degust").addEventListener("click", () => pedir(DEGUST));
   document.getElementById("btn-inscricao").addEventListener("click", () => {
     if (lerCadastro()) {
       document.getElementById("modal-form").hidden = true;
@@ -437,7 +460,7 @@ const AULAS = [
     btn.disabled = true; btn.textContent = "Confirmando...";
     const dados = new URLSearchParams({
       nome: nome.value.trim(), whatsapp: digitos, email: email.value.trim(),
-      origem: "maratona-sesdf", pagina: location.origin + location.pathname + (aulaAtual ? "#aula-" + String(aulaAtual.n).padStart(2, "0") : "#inscricao")
+      origem: "maratona-sesdf", pagina: location.origin + location.pathname + (aulaAtual ? (aulaAtual.tag ? "#" + aulaAtual.tag : "#aula-" + String(aulaAtual.n).padStart(2, "0")) : "#inscricao")
     });
     try { await fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: dados }); } catch (e) { /* segue mesmo assim */ }
     gravarCadastro();
@@ -447,7 +470,7 @@ const AULAS = [
     document.getElementById("modal-ok").hidden = false;
     const okLink = document.getElementById("ok-link");
     if (aulaAtual) {
-      document.getElementById("ok-titulo").textContent = primeiro + ", material liberado!";
+      document.getElementById("ok-titulo").textContent = primeiro + (aulaAtual.n === 0 ? ", sua degustação está liberada!" : ", material liberado!");
       document.getElementById("ok-apoio").textContent = "O download começou. Entre também no grupo de estudos para receber os avisos da Maratona.";
       okLink.href = aulaAtual.arquivo; okLink.hidden = false;
       baixar(aulaAtual);
