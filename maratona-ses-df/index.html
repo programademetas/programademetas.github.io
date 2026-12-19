@@ -200,6 +200,14 @@ footer h3 { font-size: 14px; color: var(--branco); letter-spacing: 0; }
 .cta-txt strong { color: #FFFFFF; }
 .link-edital { text-align: center; margin-top: 22px; color: var(--cinza); font-size: 15px; }
 .link-edital a { color: var(--destaque); font-weight: 700; }
+.btn-live { background: #E53935; color: #FFFFFF; }
+.btn-live:hover { background: #F04B47; }
+.mat-card { background: var(--destaque); color: #FFFFFF; border-radius: 22px; padding: 24px 28px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px 24px; align-items: center; margin: 22px 0 18px; box-shadow: 0 14px 34px rgba(91,44,143,.25); }
+.mat-card .mat-selo { display: inline-block; background: #FFFFFF; color: var(--destaque); font-size: 12px; font-weight: 800; letter-spacing: .1em; padding: 5px 14px; border-radius: 999px; }
+.mat-card h3 { font-size: 23px; margin: 10px 0 6px; color: #FFFFFF; }
+.mat-card p { color: #ECE6F5; font-size: 15px; }
+.mat-card .btn { background: #FFFFFF; color: var(--destaque); }
+@media (max-width: 760px) { .mat-card { grid-template-columns: 1fr; padding: 20px; } .mat-card .btn { width: 100%; } }
 .degust { background: var(--lilas); padding-top: 48px; }
 .degust-card { background: #FFFFFF; border: 2px solid var(--destaque); border-radius: 24px; padding: 28px 32px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 18px 28px; align-items: center; box-shadow: 0 14px 36px rgba(36,71,122,.12); }
 .degust-selo { display: inline-block; background: var(--destaque); color: #FFFFFF; font-size: 12px; font-weight: 800; letter-spacing: .1em; padding: 5px 14px; border-radius: 999px; }
@@ -234,6 +242,7 @@ footer h3 { font-size: 14px; color: var(--branco); letter-spacing: 0; }
       <p class="quando">Os conhecimentos gerais do edital da Secretaria de Saúde, <strong>ao vivo e de graça</strong> no YouTube do Prof. Rodrigo Francelino. Depois do sábado, as aulas ficam gravadas <strong>somente para os alunos do Programa de Metas</strong>.</p>
       <div class="chips"><span>LODF</span><span>LC 840/2011</span><span>Realidade do DF e RIDE</span><span>II PDPM</span><span>Maria da Penha</span><span>SUS: Lei 8.080</span></div>
       <div class="acoes">
+        <a class="btn btn-live" href="https://www.youtube.com/live/XoA-FGPS_MM" target="_blank" rel="noopener">Assistir ao vivo no YouTube</a>
         <button class="btn btn-destaque" type="button" id="btn-inscricao">Quero participar da Maratona</button>
         <a class="btn btn-contorno" href="#aulas">Ver a grade das aulas</a>
       </div>
@@ -248,7 +257,7 @@ footer h3 { font-size: 14px; color: var(--branco); letter-spacing: 0; }
   <div class="wrap">
     <span>Ao vivo e gratuito no sábado, 19/12</span>
     <span>Gravações só para alunos do Programa de Metas</span>
-    <span>Degustação grátis: 150 questões comentadas</span>
+    <span>Material da Maratona liberado aqui na página</span>
   </div>
 </div>
 
@@ -270,11 +279,19 @@ footer h3 { font-size: 14px; color: var(--branco); letter-spacing: 0; }
     <p class="eyebrow">Grade da Maratona</p>
     <h2>6 aulas, uma depois da outra</h2>
     <p class="intro">As aulas foram organizadas para fazer sentido em sequência: o II PDPM e a Lei Maria da Penha vêm juntos, porque os dois tratam da política para as mulheres. O material de cada aula fica disponível aqui assim que a aula acontece.</p>
+    <div class="mat-card">
+      <div>
+        <p class="mat-selo">MATERIAL LIBERADO</p>
+        <h3>Material completo da Maratona SES-DF</h3>
+        <p>Os slides das 6 aulas em um único PDF, com as questões que o professor resolve ao vivo.</p>
+      </div>
+      <button class="btn btn-destaque" type="button" id="btn-material">Baixar o material da Maratona</button>
+    </div>
     <ol class="aulas" id="lista-aulas"></ol>
     <div class="grupo">
       <div>
-        <h3>O link da live sai no grupo de estudos</h3>
-        <p>Entre no Grupo de Estudos SES-DF no WhatsApp para receber o link de cada aula e os avisos da Maratona.</p>
+        <h3>Acompanhe também pelo grupo de estudos</h3>
+        <p>A Maratona é ao vivo no YouTube. Entre no Grupo de Estudos SES-DF no WhatsApp para receber os avisos.</p>
       </div>
       <a class="btn btn-whats" href="https://chat.whatsapp.com/E5sLoFkMEOFCTr5tl7LxzF" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.7 2.6 4.1 3.6 1.5.7 2.1.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.3-.2z"/></svg>Entrar no grupo de estudos</a>
     </div>
@@ -358,12 +375,12 @@ const DATA = "2026-12-19";
 
 // Para liberar o material de uma aula: coloque o PDF nesta pasta e preencha "arquivo" com o nome do arquivo.
 const AULAS = [
-  { n: 1, ini: 10, tema: "Lei Orgânica do DF", arquivo: "" },
-  { n: 2, ini: 11, tema: "LC 840/2011: Regime Jurídico dos Servidores do DF", arquivo: "" },
-  { n: 3, ini: 12, tema: "Realidade do DF e RIDE", arquivo: "" },
-  { n: 4, ini: 13, tema: "II Plano Distrital de Políticas para as Mulheres (II PDPM)", arquivo: "" },
-  { n: 5, ini: 14, tema: "Lei Maria da Penha", arquivo: "" },
-  { n: 6, ini: 15, tema: "SUS: Lei 8.080/1990", arquivo: "" },
+  { n: 1, ini: 10, tema: "Lei Orgânica do DF", arquivo: "material-maratona-ses-df.pdf" },
+  { n: 2, ini: 11, tema: "LC 840/2011: Regime Jurídico dos Servidores do DF", arquivo: "material-maratona-ses-df.pdf" },
+  { n: 3, ini: 12, tema: "Realidade do DF e RIDE", arquivo: "material-maratona-ses-df.pdf" },
+  { n: 4, ini: 13, tema: "II Plano Distrital de Políticas para as Mulheres (II PDPM)", arquivo: "material-maratona-ses-df.pdf" },
+  { n: 5, ini: 14, tema: "Lei Maria da Penha", arquivo: "material-maratona-ses-df.pdf" },
+  { n: 6, ini: 15, tema: "SUS: Lei 8.080/1990", arquivo: "material-maratona-ses-df.pdf" },
 ];
 
 (function () {
@@ -416,9 +433,11 @@ const AULAS = [
     if (a && lerCadastro()) { baixar(a); return; }
     document.getElementById("modal-form").hidden = false;
     document.getElementById("modal-ok").hidden = true;
-    document.getElementById("modal-titulo").textContent = a ? (a.n === 0 ? "Baixe a degustação grátis" : "Material da Aula " + String(a.n).padStart(2, "0")) : "Participe da Maratona SES-DF";
+    document.getElementById("modal-titulo").textContent = a ? (a.titulo || (a.n === 0 ? "Baixe a degustação grátis" : "Material da Aula " + String(a.n).padStart(2, "0"))) : "Participe da Maratona SES-DF";
     abrir();
   }
+  const MATERIAL = { n: 7, arquivo: "material-maratona-ses-df.pdf", tag: "material", titulo: "Material da Maratona SES-DF" };
+  document.getElementById("btn-material").addEventListener("click", () => pedir(MATERIAL));
   const DEGUST = { n: 0, arquivo: "degustacao-programa-de-metas-ses-df.pdf", tag: "degustacao" };
   document.getElementById("btn-degust").addEventListener("click", () => pedir(DEGUST));
   if (location.hash === "#degustacao") setTimeout(() => pedir(DEGUST), 400);
