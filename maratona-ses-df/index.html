@@ -278,15 +278,7 @@ footer h3 { font-size: 14px; color: var(--branco); letter-spacing: 0; }
   <div class="wrap">
     <p class="eyebrow">Grade da Maratona</p>
     <h2>6 aulas, uma depois da outra</h2>
-    <p class="intro">As aulas foram organizadas para fazer sentido em sequência: o II PDPM e a Lei Maria da Penha vêm juntos, porque os dois tratam da política para as mulheres. O material de cada aula fica disponível aqui assim que a aula acontece.</p>
-    <div class="mat-card">
-      <div>
-        <p class="mat-selo">MATERIAL LIBERADO</p>
-        <h3>Material completo da Maratona SES-DF</h3>
-        <p>Os slides das 6 aulas em um único PDF, com as questões que o professor resolve ao vivo.</p>
-      </div>
-      <button class="btn btn-destaque" type="button" id="btn-material">Baixar o material da Maratona</button>
-    </div>
+    <p class="intro">As aulas foram organizadas para fazer sentido em sequência: o II PDPM e a Lei Maria da Penha vêm juntos, porque os dois tratam da política para as mulheres. O material de cada aula está liberado no botão ao lado de cada uma.</p>
     <ol class="aulas" id="lista-aulas"></ol>
     <div class="grupo">
       <div>
@@ -375,12 +367,12 @@ const DATA = "2026-12-19";
 
 // Para liberar o material de uma aula: coloque o PDF nesta pasta e preencha "arquivo" com o nome do arquivo.
 const AULAS = [
-  { n: 1, ini: 10, tema: "Lei Orgânica do DF", arquivo: "material-maratona-ses-df.pdf" },
-  { n: 2, ini: 11, tema: "LC 840/2011: Regime Jurídico dos Servidores do DF", arquivo: "material-maratona-ses-df.pdf" },
-  { n: 3, ini: 12, tema: "Realidade do DF e RIDE", arquivo: "material-maratona-ses-df.pdf" },
-  { n: 4, ini: 13, tema: "II Plano Distrital de Políticas para as Mulheres (II PDPM)", arquivo: "material-maratona-ses-df.pdf" },
-  { n: 5, ini: 14, tema: "Lei Maria da Penha", arquivo: "material-maratona-ses-df.pdf" },
-  { n: 6, ini: 15, tema: "SUS: Lei 8.080/1990", arquivo: "material-maratona-ses-df.pdf" },
+  { n: 1, ini: 10, tema: "Lei Orgânica do DF", arquivo: "aula-01-lei-organica-do-df.pdf" },
+  { n: 2, ini: 11, tema: "LC 840/2011: Regime Jurídico dos Servidores do DF", arquivo: "aula-02-lc-840-2011.pdf" },
+  { n: 3, ini: 12, tema: "Realidade do DF e RIDE", arquivo: "aula-03-realidade-do-df-e-ride.pdf" },
+  { n: 4, ini: 13, tema: "II Plano Distrital de Políticas para as Mulheres (II PDPM)", arquivo: "aula-04-ii-pdpm.pdf" },
+  { n: 5, ini: 14, tema: "Lei Maria da Penha", arquivo: "aula-05-lei-maria-da-penha.pdf" },
+  { n: 6, ini: 15, tema: "SUS: Lei 8.080/1990", arquivo: "aula-06-sus-lei-8080.pdf" },
 ];
 
 (function () {
@@ -436,8 +428,6 @@ const AULAS = [
     document.getElementById("modal-titulo").textContent = a ? (a.titulo || (a.n === 0 ? "Baixe a degustação grátis" : "Material da Aula " + String(a.n).padStart(2, "0"))) : "Participe da Maratona SES-DF";
     abrir();
   }
-  const MATERIAL = { n: 7, arquivo: "material-maratona-ses-df.pdf", tag: "material", titulo: "Material da Maratona SES-DF" };
-  document.getElementById("btn-material").addEventListener("click", () => pedir(MATERIAL));
   const DEGUST = { n: 0, arquivo: "degustacao-programa-de-metas-ses-df.pdf", tag: "degustacao" };
   document.getElementById("btn-degust").addEventListener("click", () => pedir(DEGUST));
   if (location.hash === "#degustacao") setTimeout(() => pedir(DEGUST), 400);
