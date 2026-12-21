@@ -142,6 +142,18 @@ a { color: inherit; }
 .whats-ses b { display: block; font-size: 16px; line-height: 1.2; }
 .whats-ses small { display: block; font-size: 13px; opacity: .85; }
 .whats-ses .seta { margin-left: auto; font-size: 30px; line-height: 1; font-weight: 700; }
+.prog-pui { background: linear-gradient(135deg, #0A1A5C 0%, #0B2C9C 55%, #1240C0 120%); grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 36px; align-items: center; padding: 36px; box-shadow: 0 18px 44px rgba(11,44,156,.3); }
+.prog-pui::after { display: none; }
+.prog-pui .status { background: #FAD41E; color: #0A1A5C; }
+.prog-pui .status::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #E53935; margin-right: 8px; vertical-align: middle; box-shadow: 0 0 0 3px rgba(229,57,53,.2); }
+.prog-pui h3 { font-size: 34px; }
+.prog-pui .dados strong { color: #FAD41E; }
+.prog-pui .btn-cta { background: #FAD41E; color: #0A1A5C; }
+.prog-pui .btn-cta:hover { background: #FFE15A; }
+.pui-capa { display: block; border-radius: 18px; overflow: hidden; box-shadow: 0 16px 40px rgba(0,0,0,.35); outline: 3px solid rgba(250,212,30,.5); }
+.pui-capa img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; transition: transform .3s ease; }
+.pui-capa:hover img { transform: scale(1.03); }
+@media (max-width: 860px) { .prog-pui { grid-template-columns: 1fr; padding: 26px; gap: 24px; } .prog-pui h3 { font-size: 28px; } .pui-capa { order: -1; } }
 @media (max-width: 860px) { .prog-sesdf { grid-template-columns: 1fr; padding: 26px; gap: 24px; } .prog-sesdf h3 { font-size: 28px; } .sesdf-video { order: -1; } }
 
 /* em breve: paletas inspiradas nas marcas */
@@ -264,6 +276,25 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
     <p class="intro">Cada programa é montado para um edital específico, com metas, questões e cronograma próprios.</p>
 
     <div class="programas">
+      <article class="prog prog-pui">
+        <div class="sesdf-txt">
+          <span class="status">Saiu o edital!</span>
+          <h3>Planejamento Urbano · GDF<span>Analista-Especialista e Analista-Técnico · Banca Instituto Consulpam</span></h3>
+          <p>Edital publicado em 21/12/2026, com 25 especialidades: Arquitetura, Engenharias, Geografia, Geologia e cursos técnicos. Baixe grátis o edital verticalizado com todo o conteúdo em checklist.</p>
+          <div class="dados">
+            <div><strong>723</strong><span>vagas (217 imediatas)</span></div>
+            <div><strong>R$ 11.433</strong><span>Analista-Especialista</span></div>
+            <div><strong>25/04</strong><span>data da prova</span></div>
+          </div>
+          <div class="acoes">
+            <a class="btn btn-cta" href="/planejamento-urbano-gdf/">Baixar o edital verticalizado grátis</a>
+          </div>
+        </div>
+        <a class="pui-capa" href="/planejamento-urbano-gdf/" aria-label="Programa de Metas Planejamento Urbano GDF">
+          <img src="/planejamento-urbano-gdf/capa-programa-planejamento-urbano-gdf.jpg" alt="Programa de Metas Planejamento Urbano GDF com o Prof. Rodrigo Francelino" loading="lazy" width="1200" height="675">
+        </a>
+      </article>
+
       <article class="prog prog-sesdf">
         <div class="sesdf-txt">
           <span class="status">Saiu o edital!</span>
