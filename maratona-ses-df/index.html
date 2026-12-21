@@ -238,7 +238,7 @@ footer h3 { font-size: 14px; color: var(--branco); letter-spacing: 0; }
     <div>
       <span class="ao-vivo"><i aria-hidden="true"></i>AO VIVO · 21 E 22/12, ÀS 19H</span>
       <h1>Maratona <em>SES-DF</em></h1>
-      <p class="sub">Continuação da Maratona: segunda (21/12) e terça (22/12), às 19h</p>
+      <p class="sub">Continuação da Maratona: segunda (21/12) e terça (22/12), às 19h. A aula de LODF já foi dada no sábado.</p>
       <p class="quando">Os conhecimentos gerais do edital da Secretaria de Saúde, <strong>ao vivo e de graça</strong> no YouTube do Prof. Rodrigo Francelino. Depois, as aulas ficam gravadas <strong>somente para os alunos do Programa de Metas</strong>.</p>
       <div class="chips"><span>LODF</span><span>LC 840/2011</span><span>Realidade do DF e RIDE</span><span>II PDPM</span><span>Maria da Penha</span><span>SUS: Lei 8.080</span></div>
       <div class="acoes">
@@ -367,12 +367,12 @@ const DATA = "2026-12-19";
 
 // Para liberar o material de uma aula: coloque o PDF nesta pasta e preencha "arquivo" com o nome do arquivo.
 const AULAS = [
-  { n: 1, ini: 10, tema: "Lei Orgânica do DF", arquivo: "aula-01-lei-organica-do-df.pdf" },
-  { n: 2, ini: 11, tema: "LC 840/2011: Regime Jurídico dos Servidores do DF", arquivo: "aula-02-lc-840-2011.pdf" },
-  { n: 3, ini: 12, tema: "Realidade do DF e RIDE", arquivo: "aula-03-realidade-do-df-e-ride.pdf" },
-  { n: 4, ini: 13, tema: "II Plano Distrital de Políticas para as Mulheres (II PDPM)", arquivo: "aula-04-ii-pdpm.pdf" },
-  { n: 5, ini: 14, tema: "Lei Maria da Penha", arquivo: "aula-05-lei-maria-da-penha.pdf" },
-  { n: 6, ini: 15, tema: "SUS: Lei 8.080/1990", arquivo: "aula-06-sus-lei-8080.pdf" },
+  { n: 1, dia: "2026-12-19", ini: 10, tema: "Lei Orgânica do DF", arquivo: "aula-01-lei-organica-do-df.pdf" },
+  { n: 2, dia: "2026-12-21", ini: 19, tema: "LC 840/2011: Regime Jurídico dos Servidores do DF", arquivo: "aula-02-lc-840-2011.pdf" },
+  { n: 3, dia: "2026-12-21", ini: 19, tema: "Realidade do DF e RIDE", arquivo: "aula-03-realidade-do-df-e-ride.pdf" },
+  { n: 4, dia: "2026-12-21", ini: 19, tema: "II Plano Distrital de Políticas para as Mulheres (II PDPM)", arquivo: "aula-04-ii-pdpm.pdf" },
+  { n: 5, dia: "2026-12-22", ini: 19, tema: "Lei Maria da Penha", arquivo: "aula-05-lei-maria-da-penha.pdf" },
+  { n: 6, dia: "2026-12-22", ini: 19, tema: "SUS: Lei 8.080/1990", arquivo: "aula-06-sus-lei-8080.pdf" },
 ];
 
 (function () {
@@ -392,11 +392,14 @@ const AULAS = [
       p.innerHTML = "<span>Pausa rápida para o almoço</span>"; lista.appendChild(p);
     }
     let status = "futura";
+    if (hojeISO > a.dia) status = "passou";
+    else if (hojeISO === a.dia && hora >= a.ini) status = "agora";
+    const rot = { "2026-12-19": "sábado (19/12)", "2026-12-21": "segunda (21/12)", "2026-12-22": "terça (22/12)" }[a.dia];
     const li = document.createElement("li");
     li.className = "aula" + (status === "agora" ? " agora" : status === "passou" ? " passou" : "");
-    const legenda = status === "agora" ? "AO VIVO AGORA no YouTube" : status === "passou" ? "Aula já realizada" : "Ao vivo em 21 ou 22/12, às 19h";
+    const legenda = status === "agora" ? "AO VIVO AGORA no YouTube" : status === "passou" ? "Aula realizada no " + rot : "Ao vivo na " + rot + ", às " + a.ini + "h";
     li.innerHTML = `<span class="num">${String(a.n).padStart(2, "0")}</span>
-      <span class="data">19h</span>
+      <span class="data">${a.dia.slice(8)}/12 · ${a.ini}h</span>
       <span class="tema">${a.tema}<small>${legenda}</small></span>
       <span class="acao"></span>`;
     const acao = li.querySelector(".acao");
