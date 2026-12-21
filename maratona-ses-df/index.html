@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Maratona SES-DF | Programa de Metas</title>
-<meta name="description" content="Maratona SES-DF com o Prof. Rodrigo Francelino: sábado, 19/12, das 10h às 16h, 6 aulas ao vivo no YouTube com os conhecimentos gerais do edital. Gratuito.">
-<meta property="og:title" content="Maratona SES-DF: 6 aulas ao vivo no sábado, 19/12">
-<meta property="og:description" content="Das 10h às 16h, ao vivo no YouTube: LODF, LC 840, Realidade do DF e RIDE, II PDPM, Maria da Penha e SUS. Gratuito.">
+<meta name="description" content="Maratona SES-DF com o Prof. Rodrigo Francelino: continuação ao vivo no YouTube na segunda (21/12) e na terça (22/12), às 19h, com os conhecimentos gerais do edital. Gratuito.">
+<meta property="og:title" content="Maratona SES-DF: continuação ao vivo em 21 e 22/12, às 19h">
+<meta property="og:description" content="Segunda e terça, às 19h, ao vivo no YouTube: LODF, LC 840, Realidade do DF e RIDE, II PDPM, Maria da Penha e SUS. Gratuito.">
 <meta property="og:image" content="https://programademetas.com.br/ses-df/capa-analise.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -236,13 +236,13 @@ footer h3 { font-size: 14px; color: var(--branco); letter-spacing: 0; }
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="ao-vivo"><i aria-hidden="true"></i>AO VIVO · SÁBADO, 19/12</span>
+      <span class="ao-vivo"><i aria-hidden="true"></i>AO VIVO · 21 E 22/12, ÀS 19H</span>
       <h1>Maratona <em>SES-DF</em></h1>
-      <p class="sub">6 aulas seguidas, das 10h às 16h</p>
-      <p class="quando">Os conhecimentos gerais do edital da Secretaria de Saúde, <strong>ao vivo e de graça</strong> no YouTube do Prof. Rodrigo Francelino. Depois do sábado, as aulas ficam gravadas <strong>somente para os alunos do Programa de Metas</strong>.</p>
+      <p class="sub">Continuação da Maratona: segunda (21/12) e terça (22/12), às 19h</p>
+      <p class="quando">Os conhecimentos gerais do edital da Secretaria de Saúde, <strong>ao vivo e de graça</strong> no YouTube do Prof. Rodrigo Francelino. Depois, as aulas ficam gravadas <strong>somente para os alunos do Programa de Metas</strong>.</p>
       <div class="chips"><span>LODF</span><span>LC 840/2011</span><span>Realidade do DF e RIDE</span><span>II PDPM</span><span>Maria da Penha</span><span>SUS: Lei 8.080</span></div>
       <div class="acoes">
-        <a class="btn btn-live" href="https://www.youtube.com/live/XoA-FGPS_MM" target="_blank" rel="noopener">Assistir ao vivo no YouTube</a>
+        <a class="btn btn-live" href="https://www.youtube.com/watch?v=qo1LPCZKyO0" target="_blank" rel="noopener">Assistir ao vivo no YouTube</a>
         <button class="btn btn-destaque" type="button" id="btn-inscricao">Quero participar da Maratona</button>
         <a class="btn btn-contorno" href="#aulas">Ver a grade das aulas</a>
       </div>
@@ -255,7 +255,7 @@ footer h3 { font-size: 14px; color: var(--branco); letter-spacing: 0; }
 
 <div class="aviso">
   <div class="wrap">
-    <span>Ao vivo e gratuito no sábado, 19/12</span>
+    <span>Ao vivo e gratuito: 21 e 22/12, às 19h</span>
     <span>Gravações só para alunos do Programa de Metas</span>
     <span>Material da Maratona liberado aqui na página</span>
   </div>
@@ -296,7 +296,7 @@ footer h3 { font-size: 14px; color: var(--branco); letter-spacing: 0; }
       <div>
         <p class="eyebrow">Não vai conseguir assistir ao vivo?</p>
         <h2>A Maratona fica gravada só para os alunos do Programa de Metas</h2>
-        <p class="cta-txt">No sábado, as 6 aulas são abertas e gratuitas. Depois, as gravações ficam disponíveis <strong>somente para quem é aluno do Programa de Metas SES-DF</strong>. Quem não puder ficar das 10h às 16h, ou quiser revisar, assiste quando quiser na plataforma.</p>
+        <p class="cta-txt">Ao vivo, as aulas são abertas e gratuitas. Depois, as gravações ficam disponíveis <strong>somente para quem é aluno do Programa de Metas SES-DF</strong>. Quem não puder assistir ao vivo, ou quiser revisar, assiste quando quiser na plataforma.</p>
         <ul>
           <li>As 6 aulas da Maratona gravadas na plataforma</li>
           <li>Estudo organizado em metas, tópico por tópico do edital</li>
@@ -392,13 +392,11 @@ const AULAS = [
       p.innerHTML = "<span>Pausa rápida para o almoço</span>"; lista.appendChild(p);
     }
     let status = "futura";
-    if (hojeISO > DATA || (hojeISO === DATA && hora >= a.ini + 1)) status = "passou";
-    else if (hojeISO === DATA && hora === a.ini) status = "agora";
     const li = document.createElement("li");
     li.className = "aula" + (status === "agora" ? " agora" : status === "passou" ? " passou" : "");
-    const legenda = status === "agora" ? "AO VIVO AGORA no YouTube" : status === "passou" ? "Aula já realizada" : "Sábado, 19/12, ao vivo";
+    const legenda = status === "agora" ? "AO VIVO AGORA no YouTube" : status === "passou" ? "Aula já realizada" : "Ao vivo em 21 ou 22/12, às 19h";
     li.innerHTML = `<span class="num">${String(a.n).padStart(2, "0")}</span>
-      <span class="data">${a.ini}h às ${a.ini + 1}h</span>
+      <span class="data">19h</span>
       <span class="tema">${a.tema}<small>${legenda}</small></span>
       <span class="acao"></span>`;
     const acao = li.querySelector(".acao");
