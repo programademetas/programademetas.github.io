@@ -142,6 +142,14 @@ a { color: inherit; }
 .whats-ses b { display: block; font-size: 16px; line-height: 1.2; }
 .whats-ses small { display: block; font-size: 13px; opacity: .85; }
 .whats-ses .seta { margin-left: auto; font-size: 30px; line-height: 1; font-weight: 700; }
+.prog-seedf-dest { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 36px; align-items: center; padding: 36px; background: linear-gradient(135deg, #22095C 0%, #3A1690 60%, #5B2C8F 130%); box-shadow: 0 18px 44px rgba(34,9,92,.3); }
+.prog-seedf-dest::after { display: none; }
+.prog-seedf-dest .status::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #E53935; margin-right: 8px; vertical-align: middle; box-shadow: 0 0 0 3px rgba(229,57,53,.2); }
+.prog-seedf-dest h3 { font-size: 34px; }
+.btn-compra-seedf { background: #FFFFFF; color: #22095C; }
+.btn-compra-seedf:hover { background: #F1ECFA; }
+.seedf-capa { outline: 3px solid rgba(255,196,0,.5); }
+@media (max-width: 860px) { .prog-seedf-dest { grid-template-columns: 1fr; padding: 26px; gap: 24px; } .prog-seedf-dest h3 { font-size: 28px; } .seedf-capa { order: -1; } }
 .prog-pui { background: linear-gradient(135deg, #0A1A5C 0%, #0B2C9C 55%, #1240C0 120%); grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 36px; align-items: center; padding: 36px; box-shadow: 0 18px 44px rgba(11,44,156,.3); }
 .prog-pui::after { display: none; }
 .prog-pui .status { background: #FAD41E; color: #0A1A5C; }
@@ -256,6 +264,53 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
     <p class="intro">Cada programa é montado para um edital específico, com metas, questões e cronograma próprios.</p>
 
     <div class="programas">
+      <article class="prog prog-seedf prog-seedf-dest">
+        <div class="sesdf-txt">
+          <span class="status">Saiu o edital!</span>
+          <h3>SEEDF 2026<span>Professor, Orientador Educacional, Analista e Gestor · Banca Quadrix</span></h3>
+          <p>O edital da Secretaria de Educação do DF foi publicado em 22/12/2026. Baixe grátis o edital verticalizado dos conhecimentos básicos e complementares. O Programa de Metas SEEDF já está com as metas em andamento, e quem entra agora recebe todas as metas já publicadas.</p>
+          <div class="dados">
+            <div><strong>120</strong><span>itens certo ou errado</span></div>
+            <div><strong>16/05</strong><span>Professor e Orientador</span></div>
+            <div><strong>06/06</strong><span>Analista e Gestor</span></div>
+          </div>
+          <div class="acoes">
+            <a class="btn btn-cta" href="/seedf/#cadastro">Baixar o edital verticalizado</a>
+            <a class="btn btn-compra-seedf" href="https://chk.eduzz.com/40QR2PJJ9B?a=38704104" target="_blank" rel="noopener">Garantir minha vaga</a>
+          </div>
+          <a class="maratona-ses" href="/maratona-seedf/"><span class="mx-data"><b>12</b>AULAS</span><span><b>Maratona SEEDF: material das aulas</b><small>LODF, LC 840, RIDE, II PDPM e mais</small></span><span class="seta" aria-hidden="true">&rsaquo;</span></a>
+          <a class="whats-ses" href="https://chat.whatsapp.com/BuTgVlAc4mqIfw5KMK3J9N" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.7 2.6 4.1 3.6 1.5.7 2.1.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.3-.2z"/></svg><span><b>Faça parte do grupo de estudos</b><small>Programa de Metas SEEDF no WhatsApp, gratuito</small></span><span class="seta" aria-hidden="true">&rsaquo;</span></a>
+        </div>
+        <a class="sesdf-video seedf-capa" href="/seedf/#cadastro" aria-label="Baixar o edital verticalizado SEEDF">
+          <img src="/seedf/capa-programa-seedf.jpg" alt="Programa de Metas SEEDF com o Prof. Rodrigo Francelino" loading="lazy" width="1200" height="675">
+          <span class="video-legenda" style="background:#22095C"><span><b>Edital verticalizado SEEDF grátis</b><small>Conhecimentos básicos e complementares em checklist</small></span></span>
+        </a>
+      </article>
+
+      <article class="prog prog-sesdf">
+        <div class="sesdf-txt">
+          <span class="status">Saiu o edital!</span>
+          <h3>SES-DF 2026<span>Especialista em Saúde · Banca Cebraspe</span></h3>
+          <p>O edital foi publicado em 16/12/2026, com 25 especialidades de nível superior. Assista à análise completa do Prof. Rodrigo Francelino e baixe grátis o edital verticalizado.</p>
+          <div class="dados">
+            <div><strong>2.379</strong><span>vagas (322 imediatas)</span></div>
+            <div><strong>R$ 4.191</strong><span>por 20h semanais</span></div>
+            <div><strong>02/05</strong><span>data da prova</span></div>
+          </div>
+          <div class="acoes">
+            <a class="btn btn-cta" href="/ses-df/#analise">Entenda tudo sobre o edital</a>
+            <a class="btn btn-compra-ses" href="https://chk.eduzz.com/7WXGOYZY0A?a=38704104" target="_blank" rel="noopener">Garantir minha vaga</a>
+          </div>
+          <a class="maratona-ses" href="/maratona-ses-df/"><span class="mx-data"><b>22/12</b>19H</span><span><b>Maratona SES-DF: aulas ao vivo e grátis</b><small>Encerramento nesta terça, às 19h, no YouTube</small></span><span class="seta" aria-hidden="true">&rsaquo;</span></a>
+          <a class="maratona-ses" href="/maratona-ses-df/#degustacao"><span class="mx-data"><b>150</b>QUEST.</span><span><b>Degustação do Programa de Metas SES-DF</b><small>150 questões comentadas, assim como você receberá no programa</small></span><span class="seta" aria-hidden="true">&rsaquo;</span></a>
+          <a class="whats-ses" href="https://chat.whatsapp.com/E5sLoFkMEOFCTr5tl7LxzF" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.7 2.6 4.1 3.6 1.5.7 2.1.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.3-.2z"/></svg><span><b>Faça parte do grupo de estudos</b><small>Programa de Metas SES-DF no WhatsApp, gratuito</small></span><span class="seta" aria-hidden="true">&rsaquo;</span></a>
+        </div>
+        <a class="sesdf-video" href="/ses-df/#analise" aria-label="Assistir à análise do edital SES-DF">
+          <img src="/ses-df/capa-analise.jpg" alt="Análise do edital SES-DF com o Prof. Rodrigo Francelino" loading="lazy" width="1200" height="675">
+          <span class="video-legenda"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span><b>Assista à análise do edital</b><small>e baixe o edital verticalizado grátis</small></span></span>
+        </a>
+      </article>
+
       <article class="prog prog-pui">
         <div class="sesdf-txt">
           <span class="status">Saiu o edital!</span>
@@ -277,46 +332,6 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
           <img src="/planejamento-urbano-gdf/capa-programa-planejamento-urbano-gdf.jpg" alt="Programa de Metas Planejamento Urbano GDF com o Prof. Rodrigo Francelino" loading="lazy" width="1200" height="675">
           <span class="video-legenda" style="background:#0A1A5C"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span><b>Assista ao lançamento do Programa de Metas</b><small>42 metas e 12.870 questões até a prova</small></span></span>
         </a>
-      </article>
-
-      <article class="prog prog-sesdf">
-        <div class="sesdf-txt">
-          <span class="status">Saiu o edital!</span>
-          <h3>SES-DF 2026<span>Especialista em Saúde · Banca Cebraspe</span></h3>
-          <p>O edital foi publicado em 16/12/2026, com 25 especialidades de nível superior. Assista à análise completa do Prof. Rodrigo Francelino e baixe grátis o edital verticalizado.</p>
-          <div class="dados">
-            <div><strong>2.379</strong><span>vagas (322 imediatas)</span></div>
-            <div><strong>R$ 4.191</strong><span>por 20h semanais</span></div>
-            <div><strong>02/05</strong><span>data da prova</span></div>
-          </div>
-          <div class="acoes">
-            <a class="btn btn-cta" href="/ses-df/#analise">Entenda tudo sobre o edital</a>
-            <a class="btn btn-compra-ses" href="https://chk.eduzz.com/7WXGOYZY0A?a=38704104" target="_blank" rel="noopener">Garantir minha vaga</a>
-          </div>
-          <a class="maratona-ses" href="/maratona-ses-df/"><span class="mx-data"><b>19/12</b>SÁB</span><span><b>Maratona SES-DF: 6 aulas ao vivo e grátis</b><small>Sábado, das 10h às 16h, no YouTube</small></span><span class="seta" aria-hidden="true">&rsaquo;</span></a>
-          <a class="maratona-ses" href="/maratona-ses-df/#degustacao"><span class="mx-data"><b>150</b>QUEST.</span><span><b>Degustação do Programa de Metas SES-DF</b><small>150 questões comentadas, assim como você receberá no programa</small></span><span class="seta" aria-hidden="true">&rsaquo;</span></a>
-          <a class="whats-ses" href="https://chat.whatsapp.com/E5sLoFkMEOFCTr5tl7LxzF" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.7 2.6 4.1 3.6 1.5.7 2.1.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.3-.2z"/></svg><span><b>Faça parte do grupo de estudos</b><small>Programa de Metas SES-DF no WhatsApp, gratuito</small></span><span class="seta" aria-hidden="true">&rsaquo;</span></a>
-        </div>
-        <a class="sesdf-video" href="/ses-df/#analise" aria-label="Assistir à análise do edital SES-DF">
-          <img src="/ses-df/capa-analise.jpg" alt="Análise do edital SES-DF com o Prof. Rodrigo Francelino" loading="lazy" width="1200" height="675">
-          <span class="video-legenda"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span><b>Assista ao lançamento do Programa de Metas</b><small>42 metas e 12.870 questões até a prova</small></span></span>
-        </a>
-      </article>
-
-      <article class="prog prog-seedf">
-        <span class="status">Inscrições abertas</span>
-        <h3>SEEDF<span>Secretaria de Estado de Educação do DF</span></h3>
-        <p>Metas com questões comentadas de LODF, Gestão Escolar e conteúdos comuns a todos os cargos, com acesso até a data da prova.</p>
-        <div class="dados">
-          <div><strong>08/12</strong><span>primeira meta</span></div>
-          <div><strong>+200</strong><span>alunos</span></div>
-          <div><strong>Grátis</strong><span>degustação</span></div>
-        </div>
-        <div class="acoes">
-          <a class="btn btn-cta" href="https://chk.eduzz.com/40QR2PJJ9B?a=38704104" target="_blank" rel="noopener">Garantir minha vaga</a>
-          <a class="btn btn-contorno" href="/seedf/">Baixar degustação grátis</a>
-          <a class="btn btn-contorno" href="/maratona-seedf/">Maratona SEEDF: material das aulas</a>
-        </div>
       </article>
 
       <article class="prog prog-ms">
