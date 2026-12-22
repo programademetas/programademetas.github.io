@@ -196,6 +196,19 @@ footer p { max-width: 70em; }
   .preco .valor { font-size: 46px; }
 }
 .btn-claro-sec { background: #FFFFFF; color: #22095C; border: 2px solid #22095C; margin-top: 10px; }
+.video-sec { background: #22095C; color: #FFFFFF; padding-block: 72px; scroll-margin-top: 20px; }
+.video-sec .eyebrow { color: #FFC400; }
+.video-sec h2 { color: #FFFFFF; margin: 8px 0 12px; font-size: clamp(26px, 3.4vw, 38px); line-height: 1.15; }
+.video-sec .intro { color: rgba(255,255,255,.85); max-width: 760px; }
+.video-box { position: relative; aspect-ratio: 16 / 9; width: 100%; max-width: 960px; margin: 28px auto 0; border-radius: 18px; overflow: hidden; box-shadow: 0 18px 48px rgba(0,0,0,.35); background: #000; }
+.video-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-acoes { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 24px; }
+.btn-whats { background: #25D366; color: #0B3D21; }
+.btn-whats:hover { background: #2EE574; }
+.video-acoes .btn-yt { background: transparent; border: 2px solid rgba(255,255,255,.5); color: #FFFFFF; }
+.link-live { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; color: #FFFFFF; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.link-live::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #FF3B3B; box-shadow: 0 0 0 4px rgba(255,59,59,.25); }
+.video-sec + .video-sec { padding-top: 0; }
 </style>
 </head>
 <body>
@@ -226,7 +239,8 @@ footer p { max-width: 70em; }
         <div><strong>16/05</strong><span>prova de Professor e Orientador</span></div>
         <div><strong>06/06</strong><span>prova de Analista e Gestor</span></div>
       </div>
-      <a class="btn btn-amarelo" href="https://chk.eduzz.com/40QR2PJJ9B?a=38704104" target="_blank" rel="noopener" style="margin-top:26px">Garantir minha vaga no Programa de Metas</a>
+      <a class="link-live" href="#analise">Assista à análise do edital com o Prof. Rodrigo Francelino</a>
+      <a class="btn btn-amarelo" href="https://chk.eduzz.com/40QR2PJJ9B?a=38704104" target="_blank" rel="noopener" style="margin-top:22px">Garantir minha vaga no Programa de Metas</a>
     </div>
 
     <div class="form-card" id="cadastro">
@@ -276,6 +290,38 @@ footer p { max-width: 70em; }
     <span>Isenção: 07 e 08/01/2027</span>
   </div>
 </div>
+
+<section class="video-sec" id="analise">
+  <div class="wrap">
+    <p class="eyebrow">Análise do edital ao vivo</p>
+    <h2>O Prof. Rodrigo Francelino analisa o edital da SEEDF</h2>
+    <p class="intro">Cargos, vagas, como é a prova da Quadrix, as notas mínimas e o que estudar primeiro. Ao vivo hoje, 22/12, às 8h, e depois gravado aqui.</p>
+    <div class="video-box">
+      <iframe src="https://www.youtube-nocookie.com/embed/8C4W5m9LpU4?rel=0" title="Análise do edital SEEDF 2026 com o Prof. Rodrigo Francelino" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <div class="video-acoes">
+      <a class="btn btn-amarelo" href="https://chk.eduzz.com/40QR2PJJ9B?a=38704104" target="_blank" rel="noopener">Garantir minha vaga no Programa de Metas</a>
+      <a class="btn btn-whats" href="https://chat.whatsapp.com/BuTgVlAc4mqIfw5KMK3J9N" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.7 2.6 4.1 3.6 1.5.7 2.1.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.3-.2z"/></svg>Entrar no grupo de estudos</a>
+      <a class="btn btn-yt" href="https://www.youtube.com/watch?v=8C4W5m9LpU4" target="_blank" rel="noopener">Assistir no YouTube</a>
+    </div>
+  </div>
+</section>
+
+<section class="video-sec" id="lancamento">
+  <div class="wrap">
+    <p class="eyebrow">Lançamento do Programa de Metas SEEDF</p>
+    <h2>Como funciona o Programa de Metas SEEDF</h2>
+    <p class="intro">A live de lançamento em que o professor explica as metas, o cronograma e como o programa prepara você até a prova.</p>
+    <div class="video-box">
+      <iframe src="https://www.youtube-nocookie.com/embed/8atcGJgqgrk?rel=0" title="Lançamento do Programa de Metas SEEDF com o Prof. Rodrigo Francelino" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <div class="video-acoes">
+      <a class="btn btn-amarelo" href="https://chk.eduzz.com/40QR2PJJ9B?a=38704104" target="_blank" rel="noopener">Garantir minha vaga no Programa de Metas</a>
+      <a class="btn btn-whats" href="https://chat.whatsapp.com/BuTgVlAc4mqIfw5KMK3J9N" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.7 2.6 4.1 3.6 1.5.7 2.1.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.3-.2z"/></svg>Entrar no grupo de estudos</a>
+      <a class="btn btn-yt" href="https://www.youtube.com/watch?v=8atcGJgqgrk" target="_blank" rel="noopener">Assistir no YouTube</a>
+    </div>
+  </div>
+</section>
 
 <section class="deg-sesdf" aria-label="Degustação grátis SES-DF">
   <style>
